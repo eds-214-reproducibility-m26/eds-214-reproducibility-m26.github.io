@@ -6,11 +6,36 @@ library(dplyr)
 
 # Define your journey points with coordinates and descriptions
 journey_points <- data.frame(
-  lat = c(40.7128, 47.6062, 71.2906, 38.1041, 22.232, 37.7749, 36.6177, 34.4208),
-  lng = c(-74.0060, -122.3321, -156.7886, -122.2566, -159.402, -122.4194, -121.8746, -119.6982),
-  name = c("New York, NY", "Seattle, WA", "Utgiagvik, AK", 
-           "Vallejo, CA", "Kilauea, HI", "San Francisco, CA", 
-           "Pacific Grove, CA", "Santa Barbara, CA"),
+  lat = c(
+    40.7128,
+    47.6062,
+    71.2906,
+    38.1041,
+    22.232,
+    37.7749,
+    36.6177,
+    34.4208
+  ),
+  lng = c(
+    -74.0060,
+    -122.3321,
+    -156.7886,
+    -122.2566,
+    -159.402,
+    -122.4194,
+    -121.8746,
+    -119.6982
+  ),
+  name = c(
+    "New York, NY",
+    "Seattle, WA",
+    "Utgiagvik, AK",
+    "Vallejo, CA",
+    "Kilauea, HI",
+    "San Francisco, CA",
+    "Pacific Grove, CA",
+    "Santa Barbara, CA"
+  ),
   description = c(
     "Undergrad in computer science",
     "Software developer at Microsoft",
@@ -28,14 +53,21 @@ journey_points <- data.frame(
 create_journey_map <- function() {
   # Create base map centered to show all points
   map <- leaflet() %>%
-    addTiles(options = tileOptions(attribution = 'Map data &copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a>')) %>%
-    fitBounds(lng1 = min(journey_points$lng) - 2, 
-              lat1 = min(journey_points$lat) - 2,
-              lng2 = max(journey_points$lng) + 2, 
-              lat2 = max(journey_points$lat) + 2)
-  
+    addTiles(
+      options = tileOptions(
+        attribution = 'Map data &copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a>'
+      )
+    ) %>%
+    fitBounds(
+      lng1 = min(journey_points$lng) - 2,
+      lat1 = min(journey_points$lat) - 2,
+      lng2 = max(journey_points$lng) + 2,
+      lat2 = max(journey_points$lat) + 2
+    )
+
   # Custom JavaScript for reveal.js integration
-  animation_js <- sprintf('
+  animation_js <- sprintf(
+    '
   function(el, x) {
     var map = this;
     var points = %s;
@@ -194,8 +226,10 @@ create_journey_map <- function() {
     `;
     document.head.appendChild(style);
   }
-  ', jsonlite::toJSON(journey_points, auto_unbox = TRUE))
-  
+  ',
+    jsonlite::toJSON(journey_points, auto_unbox = TRUE)
+  )
+
   # Apply the JavaScript to create the interactive map
   map %>% onRender(animation_js)
 }
