@@ -43,9 +43,9 @@ Each day will (approximately) follow this format.
 | 12:00-1:00 | Lunch |
 | 1:00-1:50 | Lecture 2 |
 | 1:50-2:00 | Break |
-| 2:00-3:30 | Interactive session 2 |
-| 3:30-4:00 | Flex time |
-| 4:00-4:50 | Q&A with instructors (as needed) |
+| 2:00-3:00 | Interactive session 2 |
+| 3:00-3:30 | Break |
+| 3:30-4:30 | TA Office Hours |
 :::
 
 
