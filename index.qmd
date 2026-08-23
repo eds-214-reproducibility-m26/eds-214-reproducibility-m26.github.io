@@ -72,8 +72,7 @@ knitr::include_graphics("images/max circle.png")
 ```
 ::: {.center-text}
 [**Max Czapanskiy**]{.teal-text}  
-**Email:** [maxczap@ucsb.edu](mailto::maxczap@ucsb.edu)  
-**Learn more:** [Open Ecology Lab](https://openecologylab.com)  
+**Email:** [maxczap@ucsb.edu](mailto::maxczap@ucsb.edu)
 :::
 :::
 
@@ -91,8 +90,7 @@ knitr::include_graphics("images/alessandra.png")
 ```
 ::: {.center-text}
 [**Alessandra Vidal Meza**]{.teal-text}  
-**Email:** [avidalmeza@bren.ucsb.edu](mailto::avidalmeza@bren.ucsb.edu)   
-**Learn more:** [avidalmeza.github.io](avidalmeza.github.io)
+**Email:** [avidalmeza@bren.ucsb.edu](mailto::avidalmeza@bren.ucsb.edu)
 :::
 :::
 
