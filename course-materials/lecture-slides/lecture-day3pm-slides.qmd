@@ -18,7 +18,7 @@ bibliography: references.bib
 
 <hr class="hr-teal">
 
-[Day 3 Afternoon | August 27^th^, 2025]{.custom-subtitle3}
+[Day 3 Afternoon | August 26^th^, 2026]{.custom-subtitle3}
 
 ---
 

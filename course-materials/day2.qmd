@@ -1,7 +1,7 @@
 ---
 title: "Command Line and Documentation"
 subtitle: "Day 2"
-description: "Tuesday August 26^th^, 2025"
+description: "Tuesday August 25^th^, 2026"
 bibliography: references.bib
 ---
 

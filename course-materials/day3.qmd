@@ -1,7 +1,7 @@
 ---
 title: "Git and GitHub for Workflows"
 subtitle: "Day 3"
-description: "Wednesday August 27^th^, 2025"
+description: "Wednesday August 26^th^, 2026"
 bibliography: references.bib
 ---
 

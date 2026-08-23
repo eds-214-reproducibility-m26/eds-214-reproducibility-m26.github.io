@@ -10,19 +10,19 @@ The final project for EDS 214 is to create an analytical workflow to reproduce f
 
 ## Milestones
 
-### Monday August 25^th^
+### Monday August 24^th^
 
 -   Draft a flowchart that visually describes the plan for your analysis
 
 -   Write spaghetti code that accomplishes some of the steps in your analysis
 
-### Tuesday August 26^th^
+### Tuesday August 25^th^
 
 -   Draft documentation for your data and code
 
 -   Cause a merge conflict
 
-### Wednesday August 27^th^
+### Wednesday August 26^th^
 
 -   Resolve a merge conflict
 
@@ -30,13 +30,13 @@ The final project for EDS 214 is to create an analytical workflow to reproduce f
 
 -   Merge changes using Pull requests
 
-### Thursday August 28^th^
+### Thursday August 27^th^
 
 -   Finish drafting your reproducible workflow
 
 -   Perform a [self-assessment](final-project-self-assessment.qmd) and [peer review](final-project-peer-review.qmd) to critique workflows
 
-### Friday August 26^th^
+### Friday August 28^th^
 
 -   [Submit your final project](final-project-submission.qmd) for instructor feedback
 

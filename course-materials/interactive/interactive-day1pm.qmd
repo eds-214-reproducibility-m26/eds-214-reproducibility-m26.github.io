@@ -1,7 +1,7 @@
 ---
 title: "Make Spaghetti"
 subtitle: "Day 1 Afternoon | EDS 214"
-description: "Monday August 25^th^, 2025"
+description: "Monday August 24^th^, 2026"
 bibliography: references.bib
 editor: visual
 ---

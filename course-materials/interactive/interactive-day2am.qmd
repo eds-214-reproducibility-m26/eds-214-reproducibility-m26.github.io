@@ -1,7 +1,7 @@
 ---
 title: "Navigate the Server"
 subtitle: "Day 2 Morning | EDS 214"
-description: "Tuesday August 26^th^, 2025"
+description: "Tuesday August 25^th^, 2026"
 editor: visual
 ---
 

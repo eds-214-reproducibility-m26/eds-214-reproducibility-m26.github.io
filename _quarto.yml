@@ -18,15 +18,15 @@ website:
         target: _blank
       - text: course materials
         menu:
-          - text: day 1 (8/25)
+          - text: day 1 (8/24)
             href: course-materials/day1.qmd
-          - text: day 2 (8/26)
+          - text: day 2 (8/25)
             href: course-materials/day2.qmd
-          - text: day 3 (8/27)
+          - text: day 3 (8/26)
             href: course-materials/day3.qmd
-          - text: day 4 (8/28)
+          - text: day 4 (8/27)
             href: course-materials/day4.qmd
-          - text: day 5 (8/29)
+          - text: day 5 (8/28)
             href: course-materials/day5.qmd
       - text: final project
         href: course-materials/final-project/final-project.qmd

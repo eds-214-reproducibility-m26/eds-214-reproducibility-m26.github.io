@@ -1,7 +1,7 @@
 ---
 title: "Draft Quarto Analysis"
 subtitle: "Day 4 Morning | EDS 214"
-description: "Thursday August 28^th^, 2025"
+description: "Thursday August 27^th^, 2026"
 editor: visual
 ---
 
