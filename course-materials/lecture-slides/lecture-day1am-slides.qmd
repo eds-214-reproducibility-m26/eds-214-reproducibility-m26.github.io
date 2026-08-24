@@ -21,9 +21,25 @@ bibliography: references.bib
 
 ---
 
-## {#welcome data-menu-title="Welcome to EDS 214!"} 
+## {#welcome data-menu-title="Welcome to EDS 214!"}
 
-[Welcome to EDS 214!]{.slide-title}
+[Welcome back!]{.slide-title}
+
+<hr>
+
+Over the last two weeks in EDS 221, you learned foundational concepts and tools for writing code
+
+<br>
+
+. . .
+
+[This week in EDS 214, you'll learn how to 🤖 **automate**, 🗂 **organize**, and  📝 **document** your code, to better 🤝 **collaborate** in teams]{.body-text-m}
+
+---
+
+## {#workflows-reproducibility data-menu-title="Workflows and Reproducibility"} 
+
+[Workflows and Reproducibility]{.slide-title}
 
 <hr>
 
@@ -33,13 +49,13 @@ This is a class about workflows and reproducibility
 
 . . . 
 
-[The workflow is the fundamental unit of data science]{.body-text-m}
+[The **workflow** is the fundamental unit of data science]{.body-text-m}
 
 <br> 
 
 . . . 
 
-[Reproducibility ensures workflows don't become dead ends]{.body-text-m}
+[**Reproducibility** ensures workflows don't become dead ends]{.body-text-m}
 
 <br>
 
@@ -78,53 +94,21 @@ This is a class about workflows and reproducibility
 
 ---
 
-## {#meet-max data-menu-title="Hi, I'm Max"}
-
-[Hi, I'm Max 👋]{.slide-title}
-
-```{r}
-source("journey.R")
-journey_map
-```
-
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-::: {.fragment .journey-step}
-:::
-
----
-
 ## {#what-is-workflow1 data-menu-title="What is a workflow?"} 
 
 [What is a workflow?]{.slide-title}
 
 <hr>
 
-**THINK** Take 1 minute to write down your own definition. Consider:
+**THINK** Take 1 minute to think of a time you performed an analysis. What did your workflow look like?
 
-  * What are the components? How do they fit together?
-  * Who is the audience?
-  * What would the alternative be?
+  * What were you analyzing?
+  * Who was the audience for your analysis? Who were your collaborators?
+  * What challenges did you encounter sharing data, code, or results?
 
-**PAIR** Turn to your neighbor and discuss your definitions
+**PAIR** Turn to your neighbor and discuss your experiences. Identify at least one shared element of your experiences, and at least one differing.
 
-**SHARE** I will randomly call on a pair to share one shared element and one differing element
+**SHARE** I will randomly call on a pair to share.
 
 ---
 
@@ -171,7 +155,7 @@ The final workflow masks a trajectory of exploration and dead ends
 
 * What if you work for a public utility, a non-governmental organization, or a private firm? 
 * Articulate one argument for and against the importance of reproducibility.
-* I will randomly call on a pair to share
+* I will randomly call on a pair to share.
 
 ---
 
@@ -217,11 +201,24 @@ The final workflow masks a trajectory of exploration and dead ends
 
 [Lectures and interactive activities for learning goals]{.body-text-l}
 
-  * Automation
-  * Organization
-  * Documentation
-  * Scale(ation)
-  * Collaboration
+  * 🤖 **Automation**
+  * 🗂 **Organization**
+  * 📝 **Documentation**
+  * 🤝 **Collaboration**
+
+---
+
+## {#syllabus data-menu-title="Syllabus"} 
+
+[Syllabus]{.slide-title}
+
+<hr>
+
+Take 5 minutes to look at the course syllabus.
+
+**_What are the requirements for an A?_**
+
+**_Do you have any questions?_**
 
 ---
 
@@ -233,7 +230,7 @@ The final workflow masks a trajectory of exploration and dead ends
 
 * No points out of 100
 * A rubric of specifications (specs) for your final project
-* Meet (or exceed) specs and participate in class - get an A
+* Meet specs and participate in class - get an A
 
 <br>
 
