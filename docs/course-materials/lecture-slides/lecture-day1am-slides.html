@@ -342,16 +342,6 @@
       margin-right: 0; 
     }
   </style>
-  <link href="../../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
-  <script src="../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
-  <script src="../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-  <link href="../../site_libs/leaflet-1.3.1/leaflet.css" rel="stylesheet">
-  <script src="../../site_libs/leaflet-1.3.1/leaflet.js"></script>
-  <link href="../../site_libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet">
-  <script src="../../site_libs/proj4-2.6.2/proj4.min.js"></script>
-  <script src="../../site_libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
-  <link href="../../site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet">
-  <script src="../../site_libs/leaflet-binding-2.2.3/leaflet.js"></script>
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -367,16 +357,26 @@
 </section>
 <section id="welcome" class="slide level2" data-menu-title="Welcome to EDS 214!">
 <h2></h2>
-<p><span class="slide-title">Welcome to EDS 214!</span></p>
+<p><span class="slide-title">Welcome back!</span></p>
+<hr>
+<p>Over the last two weeks in EDS 221, you learned foundational concepts and tools for writing code</p>
+<p><br></p>
+<div class="fragment">
+<p><span class="body-text-m">This week in EDS 214, you’ll learn how to 🤖 <strong>automate</strong>, 🗂 <strong>organize</strong>, and 📝 <strong>document</strong> your code, to better 🤝 <strong>collaborate</strong> in teams</span></p>
+</div>
+</section>
+<section id="workflows-reproducibility" class="slide level2" data-menu-title="Workflows and Reproducibility">
+<h2></h2>
+<p><span class="slide-title">Workflows and Reproducibility</span></p>
 <hr>
 <p>This is a class about workflows and reproducibility</p>
 <p><br></p>
 <div class="fragment">
-<p><span class="body-text-m">The workflow is the fundamental unit of data science</span></p>
+<p><span class="body-text-m">The <strong>workflow</strong> is the fundamental unit of data science</span></p>
 <p><br></p>
 </div>
 <div class="fragment">
-<p><span class="body-text-m">Reproducibility ensures workflows don’t become dead ends</span></p>
+<p><span class="body-text-m"><strong>Reproducibility</strong> ensures workflows don’t become dead ends</span></p>
 <p><br></p>
 </div>
 <div class="fragment">
@@ -399,58 +399,18 @@
 </div>
 </div>
 </section>
-<section id="meet-max" class="slide level2" data-menu-title="Hi, I'm Max">
-<h2></h2>
-<p><span class="slide-title">Hi, I’m Max 👋</span></p>
-<div class="cell">
-<div class="cell-output-display">
-<div class="leaflet html-widget html-fill-item" id="htmlwidget-a408dc4593aeb293b5b1" style="width:960px;height:480px;"></div>
-<script type="application/json" data-for="htmlwidget-a408dc4593aeb293b5b1">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}],"fitBounds":[20.232,-161.402,73.2906,-72.006,[]]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\n  function(el, x) {\n    var map = this;\n    var points = [{\"lat\":40.7128,\"lng\":-74.006,\"name\":\"New York, NY\",\"description\":\"Undergrad in computer science\",\"order\":1},{\"lat\":47.6062,\"lng\":-122.3321,\"name\":\"Seattle, WA\",\"description\":\"Software developer at Microsoft\",\"order\":2},{\"lat\":71.2906,\"lng\":-156.7886,\"name\":\"Utgiagvik, AK\",\"description\":\"Seabirds in the Alaskan Arctic\",\"order\":3},{\"lat\":38.1041,\"lng\":-122.2566,\"name\":\"Vallejo, CA\",\"description\":\"Counting ducks for USGS\",\"order\":4},{\"lat\":22.232,\"lng\":-159.402,\"name\":\"Kilauea, HI\",\"description\":\"Tracking seabirds in Hawaii\",\"order\":5},{\"lat\":37.7749,\"lng\":-122.4194,\"name\":\"San Francisco, CA\",\"description\":\"MS in GIS\",\"order\":6},{\"lat\":36.6177,\"lng\":-121.8746,\"name\":\"Pacific Grove, CA\",\"description\":\"PhD in Marine Biology\",\"order\":7},{\"lat\":34.4208,\"lng\":-119.6982,\"name\":\"Santa Barbara, CA\",\"description\":\"Teaching MEDS and Marine Science\",\"order\":8}];\n    var currentIndex = 0;\n    var animatedLine = L.polyline([], {\n      color: \"#FF6B35\", \n      weight: 4, \n      opacity: 0.8,\n      dashArray: \"10, 10\"\n    }).addTo(map);\n    \n    var markers = [];\n    \n    // Add progress indicator\n    var progressControl = L.control({position: \"topright\"});\n    progressControl.onAdd = function(map) {\n      var div = L.DomUtil.create(\"div\", \"progress-control\");\n      div.innerHTML = `\n        <div id=\"journey-progress\" style=\"\n          background: rgba(255, 107, 53, 0.9); \n          color: white; \n          border: none; \n          padding: 8px 12px; \n          border-radius: 5px;\n          font-weight: bold;\n          box-shadow: 0 2px 4px rgba(0,0,0,0.2);\n          font-size: 14px;\n        \">Journey: 0 / ${points.length}<\/div>\n      `;\n      return div;\n    };\n    progressControl.addTo(map);\n    \n    // Create custom icon for markers\n    var customIcon = L.divIcon({\n      html: `<div style=\"\n        background: #FF6B35; \n        border: 3px solid white; \n        border-radius: 50%; \n        width: 20px; \n        height: 20px;\n        box-shadow: 0 2px 4px rgba(0,0,0,0.3);\n      \"><\/div>`,\n      className: \"custom-marker\",\n      iconSize: [20, 20],\n      iconAnchor: [10, 10]\n    });\n    \n    function addNextLocation() {\n      if (currentIndex >= points.length) return;\n      \n      var point = points[currentIndex];\n      var latLng = [point.lat, point.lng];\n      \n      // Add point to animated line\n      animatedLine.addLatLng(latLng);\n      \n      // Create popup content\n      var popupContent = `\n        <div style=\"text-align: center; font-family: Arial, sans-serif;\">\n          <h4 style=\"margin: 5px 0; color: #FF6B35;\">${point.name}<\/h4>\n          <p style=\"margin: 5px 0; font-size: 14px; color: #666;\">${point.description}<\/p>\n          <small style=\"color: #999;\">Stop ${point.order} of ${points.length}<\/small>\n        <\/div>\n      `;\n      \n      // Add marker\n      var marker = L.marker(latLng, {icon: customIcon}).addTo(map);\n      marker.bindPopup(popupContent, {\n        maxWidth: 300,\n        className: \"custom-popup\"\n      });\n      markers.push(marker);\n      \n      // Pan to point\n      map.flyTo(latLng, map.getZoom() > 6 ? map.getZoom() : 6, {\n        animate: true,\n        duration: 1.5\n      });\n      \n      // Show popup after pan\n      setTimeout(function() {\n        marker.openPopup();\n      }, 1000);\n      \n      currentIndex++;\n      \n      // Update progress\n      document.getElementById(\"journey-progress\").innerHTML = \n        `Journey: ${currentIndex} / ${points.length}`;\n    }\n    \n    // Global function to advance map animation\n    window.advanceJourney = function() {\n      addNextLocation();\n    };\n    \n    // Reveal.js integration - listen for fragment events\n    if (typeof Reveal !== \"undefined\") {\n      Reveal.on(\"fragmentshown\", function(event) {\n        if (event.fragment.classList.contains(\"journey-step\")) {\n          addNextLocation();\n        }\n      });\n      \n      Reveal.on(\"fragmenthidden\", function(event) {\n        if (event.fragment.classList.contains(\"journey-step\") && currentIndex > 0) {\n          // Remove last location when going backwards\n          currentIndex--;\n          var lastMarker = markers.pop();\n          if (lastMarker) map.removeLayer(lastMarker);\n          \n          var lineCoords = animatedLine.getLatLngs();\n          if (lineCoords.length > 0) {\n            lineCoords.pop();\n            animatedLine.setLatLngs(lineCoords);\n          }\n          \n          document.getElementById(\"journey-progress\").innerHTML = \n            `Journey: ${currentIndex} / ${points.length}`;\n            \n          // Pan to previous location\n          if (currentIndex > 0) {\n            var prevPoint = points[currentIndex - 1];\n            map.flyTo([prevPoint.lat, prevPoint.lng], map.getZoom());\n          }\n        }\n      });\n    }\n    \n    // Add custom CSS\n    var style = document.createElement(\"style\");\n    style.textContent = `\n      .custom-popup .leaflet-popup-content-wrapper {\n        border-radius: 8px;\n        box-shadow: 0 3px 6px rgba(0,0,0,0.16);\n      }\n      .custom-popup .leaflet-popup-tip {\n        background: white;\n      }\n      .animation-control {\n        background: transparent;\n        border: none;\n      }\n      #start-animation:hover {\n        transform: translateY(-1px);\n        box-shadow: 0 4px 8px rgba(0,0,0,0.2);\n      }\n      .journey-step {\n        opacity: 0;\n        transition: opacity 0.3s ease;\n      }\n      .journey-step.visible {\n        opacity: 1;\n      }\n    `;\n    document.head.appendChild(style);\n  }\n  ).call(this.getMap(), el, x, data);\n}","data":null}]}}</script>
-</div>
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-<div class="fragment journey-step">
-
-</div>
-</section>
 <section id="what-is-workflow1" class="slide level2" data-menu-title="What is a workflow?">
 <h2></h2>
 <p><span class="slide-title">What is a workflow?</span></p>
 <hr>
-<p><strong>THINK</strong> Take 1 minute to write down your own definition. Consider:</p>
+<p><strong>THINK</strong> Take 1 minute to think of a time you performed an analysis. What did your workflow look like?</p>
 <ul>
-<li>What are the components? How do they fit together?</li>
-<li>Who is the audience?</li>
-<li>What would the alternative be?</li>
+<li>What were you analyzing?</li>
+<li>Who was the audience for your analysis? Who were your collaborators?</li>
+<li>What challenges did you encounter sharing data, code, or results?</li>
 </ul>
-<p><strong>PAIR</strong> Turn to your neighbor and discuss your definitions</p>
-<p><strong>SHARE</strong> I will randomly call on a pair to share one shared element and one differing element</p>
+<p><strong>PAIR</strong> Turn to your neighbor and discuss your experiences. Identify at least one shared element of your experiences, and at least one differing.</p>
+<p><strong>SHARE</strong> I will randomly call on a pair to share.</p>
 </section>
 <section id="what-is-workflow2" class="slide level2" data-menu-title="What is a workflow?">
 <h2></h2>
@@ -480,7 +440,7 @@
 <ul>
 <li>What if you work for a public utility, a non-governmental organization, or a private firm?</li>
 <li>Articulate one argument for and against the importance of reproducibility.</li>
-<li>I will randomly call on a pair to share</li>
+<li>I will randomly call on a pair to share.</li>
 </ul>
 </section>
 <section id="global-local-goals" class="slide level2" data-menu-title="Global and local goals">
@@ -510,12 +470,19 @@
 <p><span class="body-text-l">Reproduce a workflow (starting today!)</span></p>
 <p><span class="body-text-l">Lectures and interactive activities for learning goals</span></p>
 <ul>
-<li>Automation</li>
-<li>Organization</li>
-<li>Documentation</li>
-<li>Scale(ation)</li>
-<li>Collaboration</li>
+<li>🤖 <strong>Automation</strong></li>
+<li>🗂 <strong>Organization</strong></li>
+<li>📝 <strong>Documentation</strong></li>
+<li>🤝 <strong>Collaboration</strong></li>
 </ul>
+</section>
+<section id="syllabus" class="slide level2" data-menu-title="Syllabus">
+<h2></h2>
+<p><span class="slide-title">Syllabus</span></p>
+<hr>
+<p>Take 5 minutes to look at the course syllabus.</p>
+<p><strong><em>What are the requirements for an A?</em></strong></p>
+<p><strong><em>Do you have any questions?</em></strong></p>
 </section>
 <section id="grading" class="slide level2" data-menu-title="Specification-based grading">
 <h2></h2>
@@ -524,7 +491,7 @@
 <ul>
 <li>No points out of 100</li>
 <li>A rubric of specifications (specs) for your final project</li>
-<li>Meet (or exceed) specs and participate in class - get an A</li>
+<li>Meet specs and participate in class - get an A</li>
 </ul>
 <p><br></p>
 <div class="fragment">
@@ -539,14 +506,94 @@
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p></section>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="course-schedule1" class="slide level2" data-menu-title="Course schedule">
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule1.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p><ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span style="color:#78A540;"><strong>Monday</strong></span></td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+<ul>
 <li>Introduction to workflows and reproducibility</li>
 <li>Begin working on your final project!</li>
 </ul>
@@ -555,8 +602,48 @@
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule2.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p><ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td><span style="color:#78A540;"><strong>Tuesday</strong></span></td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+<ul>
 <li>Command line interfaces, remote server (Workbench)</li>
 <li>Documentation - purpose, audience, flavors</li>
 </ul>
@@ -565,8 +652,48 @@
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule3.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p><ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td><span style="color:#78A540;"><strong>Wednesday</strong></span></td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+<ul>
 <li>Advanced git and GitHub functionality for collaboration</li>
 <li>Apply what you’ve learned to your final project</li>
 </ul>
@@ -575,8 +702,48 @@
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule4.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p><ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td><span style="color:#78A540;"><strong>Thursday</strong></span></td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+<ul>
 <li>Final project drafts completed</li>
 <li>Self assessment and peer feedback</li>
 </ul>
@@ -585,8 +752,48 @@
 <h2></h2>
 <p><span class="slide-title">Course schedule</span></p>
 <hr>
-
-<img data-src="images/schedule5.png" style="width:100.0%" class="r-stretch quarto-figure-center"><p class="caption">Course schedule for EDS 214</p><ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>AM</th>
+<th>PM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td><strong>Lecture:</strong> Reproducible workflows<br><strong>Interactive:</strong> Plan an analysis</td>
+<td><strong>Lecture:</strong> Workflow organization<br><strong>Interactive:</strong> Make spaghetti</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td><strong>Lecture:</strong> Command line and remote server<br><strong>Interactive:</strong> Navigate the server</td>
+<td><strong>Lecture:</strong> Documentation<br><strong>Interactive:</strong> READMEs, comments, and style</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td><strong>Lecture:</strong> Version control with git<br><strong>Interactive:</strong> git branching</td>
+<td><strong>Lecture:</strong> Collaboration with GitHub<br><strong>Interactive:</strong> Refactor a function</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td><strong>Lecture:</strong> Draft Quarto analysis<br><strong>Interactive:</strong> Self assessment</td>
+<td><strong>Lecture:</strong> Peer feedback and contributions<br><strong>Interactive:</strong> Open work time</td>
+</tr>
+<tr class="odd">
+<td><span style="color:#78A540;"><strong>Friday</strong></span></td>
+<td><strong>Lecture:</strong> Meet your next instructor<br><strong>Interactive:</strong> Final project submission</td>
+<td><strong>Lecture:</strong> Instructor feedback<br><strong>Interactive:</strong> Project wrap-up</td>
+</tr>
+</tbody>
+</table>
+<ul>
 <li>Final project submission and instructor feedback</li>
 <li>Course wrap up</li>
 </ul>
@@ -620,6 +827,67 @@
 <p><span class="fragment">“It takes more activation energy to ‘do it right’, but you save yourself loads of time relative to doing it by brute force.”</span></p>
 <p><span class="fragment">“In my current job I’m often asked to do similar analyses for multiple projects. I can save a lot of time by recycling code between projects.”</span></p>
 <p><span class="fragment">“Collaboration and communication become <em>a lot</em> easier when you have your workflow laid out and organized instead of all jumbled in your brain.”</span></p>
+</div>
+</div>
+</section>
+<section id="flowcharts1" class="slide level2" data-menu-title="Flowchart best practices">
+<h2></h2>
+<p><span class="slide-title">Flowchart best practices</span></p>
+<hr>
+<p><span class="body-text-l center-text">Which is quicker to understand?</span></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<pre><code>1. Read in the data
+  - There are three CSV files in the data/ folder
+  
+2. Clean the data
+  - Convert date to YYYY-MM-DD using as.Date()
+  
+3. Process the measurements
+  - The units are all consistent, but the temporal sampling isn't
+  
+4. Visualize the results
+  - I think the data frame needs to be pivoted from wide to long</code></pre>
+</div><div class="column" style="width:50%;">
+<p><img data-src="images/day2/flowchart.png"></p>
+</div>
+</div>
+</section>
+<section id="flowcharts2" class="slide level2" data-menu-title="Flowchart best practices">
+<h2></h2>
+<p><span class="slide-title">Flowchart best practices</span></p>
+<hr>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><span class="body-text-l">Do:</span></p>
+<ul>
+<li>Use visuals</li>
+<li>Keep it simple</li>
+<li>Use consistent shapes</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><span class="body-text-l">Why?</span></p>
+<ul>
+<li>Visual processing is fast</li>
+<li>Visual memory is strong</li>
+<li>Identify structures and errors</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="flowcharts3" class="slide level2" data-menu-title="Flowchart best practices">
+<h2></h2>
+<p><span class="slide-title">Flowchart best practices</span></p>
+<hr>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><span class="body-text-l">My system:</span></p>
+<p><img data-src="images/day2/flowchart-legend.png"></p>
+</div><div class="column" style="width:50%;">
+<div class="body-text-l">
+<p>Use your own!</p>
+<p><em>Consistency</em> is what matters</p>
+</div>
 </div>
 </div>
 </section>
@@ -859,44 +1127,6 @@ Wickham, Hadley, Mine Çetinkaya-Rundel, and Garrett Grolemund. 2023. <em>R for 
         ]
       });
     </script>
-    
-    <script>
-      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
-      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
-      // slide changes (different for each slide format).
-      (function () {
-        // dispatch for htmlwidgets
-        function fireSlideEnter() {
-          const event = window.document.createEvent("Event");
-          event.initEvent("slideenter", true, true);
-          window.document.dispatchEvent(event);
-        }
-
-        function fireSlideChanged(previousSlide, currentSlide) {
-          fireSlideEnter();
-
-          // dispatch for shiny
-          if (window.jQuery) {
-            if (previousSlide) {
-              window.jQuery(previousSlide).trigger("hidden");
-            }
-            if (currentSlide) {
-              window.jQuery(currentSlide).trigger("shown");
-            }
-          }
-        }
-
-        // hookup for slidy
-        if (window.w3c_slidy) {
-          window.w3c_slidy.add_observer(function (slide_num) {
-            // slide_num starts at position 1
-            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
-          });
-        }
-
-      })();
-    </script>
-
     <script id="quarto-html-after-body" type="application/javascript">
     window.document.addEventListener("DOMContentLoaded", function (event) {
       const toggleBodyColorMode = (bsSheetEl) => {
