@@ -3,7 +3,6 @@ title: "Plan an Analysis"
 subtitle: "Day 1 Morning | EDS 214"
 description: "Monday August 24^th^, 2026"
 bibliography: references.bib
-editor: visual
 ---
 
 ## Background
@@ -24,10 +23,17 @@ The data are available through the [Environmental Data Initiative](edirepository
 
 ### Setup
 
-1.  Create a new RStudio project.
-2.  Create a GitHub repo.
-3.  Download the data from @mcdowell2024 and put it in your project folder.
-4.  Make an initial commit and push to GitHub.
+1.  Initialize your local folder.
+  - Create a new folder for EDS 214.
+  - Inside of it, create a folder called <yourinitials>214final. E.g., mfc214final. Open the folder in Positron.
+  - Create a local git repo.
+2.  Get the data.
+  - Download the data from @mcdowell2024.
+  - Put the data in your project folder.
+  - Commit the changes.
+3.  Create a GitHub repo.
+  - Create a repo on GitHub with the same name as your local repo.
+  - Push your local repo to GitHub.
 
 ### Explore
 

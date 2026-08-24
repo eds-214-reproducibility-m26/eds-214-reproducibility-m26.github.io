@@ -1,0 +1,102 @@
+---
+title: "Workflow Organization Jigsaw"
+subtitle: "Day 1 Afternoon | EDS 214"
+format:
+  pdf:
+    documentclass: article
+    geometry: margin=1in
+    fontsize: 11pt
+    toc: false
+    number-sections: false
+---
+
+## Part 1: Explore your workflow
+
+Your workflow: \underline{\hspace{12cm}}
+
+\vspace{1mm}
+
+Try to find the following four components in the workflow, and for each one note **the folder(s) containing it** and **how you found it** (intuition? documentation? parsing code?):
+
+- Raw data
+- Code
+- Outputs
+- Documentation
+
+\vspace{3mm}
+
+**Raw data**
+
+Folder(s): \underline{\hspace{6.5cm}} How you found it: \underline{\hspace{6.5cm}}
+
+\vspace{2mm}
+Notes: \underline{\hspace{15.5cm}}
+
+\vspace{8mm}
+
+**Code**
+
+Folder(s): \underline{\hspace{6.5cm}} How you found it: \underline{\hspace{6.5cm}}
+
+\vspace{2mm}
+Notes: \underline{\hspace{15.5cm}}
+
+\vspace{8mm}
+
+**Outputs**
+
+Folder(s): \underline{\hspace{6.5cm}} How you found it: \underline{\hspace{6.5cm}}
+
+\vspace{2mm}
+Notes: \underline{\hspace{15.5cm}}
+
+\vspace{8mm}
+
+**Documentation**
+
+Folder(s): \underline{\hspace{6.5cm}} How you found it: \underline{\hspace{6.5cm}}
+
+\vspace{2mm}
+Notes: \underline{\hspace{15.5cm}}
+
+{{< pagebreak >}}
+
+## Part 2: Compare workflows
+
+- Form groups with one student *from each* workflow
+- Each person shares what they found in their workflow
+- As a group, write down 2 traits of a workflow that make it *easy* and *challenging* to find things (4 traits total)
+- Provide examples for each
+- I will randomly call on a group to share
+
+\vspace{6mm}
+
+**Easy to find things when...**
+
+1\. Trait: \underline{\hspace{13cm}}
+
+\vspace{2mm}
+Example: \underline{\hspace{12.3cm}}
+
+\vspace{14mm}
+
+2\. Trait: \underline{\hspace{13cm}}
+
+\vspace{2mm}
+Example: \underline{\hspace{12.3cm}}
+
+\vspace{20mm}
+
+**Challenging to find things when...**
+
+1\. Trait: \underline{\hspace{13cm}}
+
+\vspace{2mm}
+Example: \underline{\hspace{12.3cm}}
+
+\vspace{14mm}
+
+2\. Trait: \underline{\hspace{13cm}}
+
+\vspace{2mm}
+Example: \underline{\hspace{12.3cm}}
