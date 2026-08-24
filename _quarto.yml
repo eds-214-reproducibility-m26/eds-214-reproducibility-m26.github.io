@@ -30,13 +30,6 @@ website:
             href: course-materials/day5.qmd
       - text: final project
         href: course-materials/final-project/final-project.qmd
-      - text: resources
-        menu: 
-          - text: recommended readings & resources
-            href: resources.qmd
-          - text: MEDS installation guide
-            href: https://ucsb-meds.github.io/MEDS-installation-guide/
-            target: _blank
       - icon: github
         menu:
           - text: Source Code
