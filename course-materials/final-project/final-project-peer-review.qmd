@@ -1,6 +1,5 @@
 ---
 title: "Final Project Peer Feedback and Contribution"
-editor: visual
 ---
 
 ## Goal
@@ -23,28 +22,34 @@ At the same time, be constructive. Good peer review is a gift - an opportunity t
 
 ## Instructions
 
+::: {.callout-caution}
+
+Read the following instructions thoroughly and follow each step carefully.
+
+:::
+
 ### Peer feedback
 
-1.  Create a **peer review** conga line. Everyone should give and receive feedback from different students.
+1.  Find your peer review assignment in the [EDS 214 Peer Review Loop](https://docs.google.com/spreadsheets/d/1awUI-fXwprQAcO-XX5ZDyhftFGu3waT6HLjg8Bxhw8A/edit?usp=sharing). Everyone should give and receive feedback from different students. Add your final project URL to your row of the 
 2.  Fork the repo of the student you're giving feedback to. Clone it on your computer.
 3.  Create a markdown file in your forked repo called `peer-assessment.md`.
-4.  As with the self assessment, create one header for each category of specs (except Collaboration) and a subheader for each individual spec.
+4.  As with the self assessment, create one header for each spec (except Collaboration).
 5.  For each spec, assess your peer's work as *Not yet* or *Meets spec*. In one to two sentences, explain your assessment.
     1.  For each spec you assess as *Not yet*, open an Issue on your peer's GitHub repo describing what you think they could do to meet the spec.
-    2.  If you think every spec has been met, open an Issue describing what you think they could do to *Exceed* an eligible spec.
+    2.  If you think every spec has been met, open an Issue describing an improvement they could make to their repo.
 6.  Commit your changes and push to GitHub.
-7.  Open a pull request. Tag my username (\@FlukeAndFeather) in the description of the pull request so I get a notification about it.
+7.  Open a pull request. Tag Max (\@FlukeAndFeather) and Ale (\@avidalmeza) in the **body** of the pull request so we get notifications about it. 
 8.  When you receive your reviewer's pull request, read their feedback and merge it.
 
 ### Peer contribution
 
 This will be very similar to the last part, but instead of opening issues you're going to be closing them by making contributions. Contributions can be code, but they can also be documentation or organization.
 
-1.  Create a **peer** **contribution** conga line. Everyone should give and receive contributions from different students.
+1.  You will make a contribution to the repo of the student who provided your peer feedback.
 2.  Fork the repo of the student you're contributing to. Clone it on your computer.
 3.  Choose an Issue in their repo you can contribute to.\
     *Let's say you chose an Issue about documenting a function.*
-4.  Respond to the Issue with a plan for how you'll contribute.\
+4.  Respond in the Issue thread with a description of how you'll contribute.\
     *You could describe the function's parameters, return value, and internal logic.*
 5.  Make changes in your local repo. Commit and push.\
     *Add comments to the function providing proper documentation*.

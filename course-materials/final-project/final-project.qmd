@@ -1,7 +1,6 @@
 ---
 title: "Final Project"
 bibliography: references.bib
-editor: visual
 ---
 
 ## Goals
@@ -46,62 +45,64 @@ The final project for EDS 214 is to create an analytical workflow to reproduce f
 
 ## Specifications
 
-Your final project will be assessed according to specifications spread across the five learning objectives. I will give you feedback on each specification and assess your work as *Not yet* or *Meets spec*. A few specifications (indicated in bold below) offer opportunities for *Exceeds spec*. You will have an opportunity to incorporate my feedback and move your assessments up a category.
-
-::: callout-note
-*What's the difference between Meets and Exceeds spec?* In brief, professionalism. To [meet]{.underline} a spec, you have to demonstrate your competency. To [exceed]{.underline} a spec, you have to demonstrate that competency *as you would in the workplace*. The difference is subjective and beauty is, admittedly, in the eye of the beholder. I suggest keeping the following in mind as you complete your final project:
-
--   You will have multiple opportunities to receive and incorporate feedback.
-
--   The bar for an A is exceeding two (2) specs in different learning objectives.
-
--   Learning the subjective difference between "good enough" and "professional quality" is an important outcome of this program!
-:::
+Your final project will be assessed according to specifications spread across the five learning objectives. Your peers instructors will give you feedback on each specification and assess your work as *Not yet* or *Meets spec*. You will have opportunities to incorporate feedback and move your assessments up a category.
 
 ### Automate
 
-\[ \] **Running the entire analysis requires rendering one Quarto document**
+- [ ] **The entire analysis is automated**
+  - Data reading and cleaning is handled in a standalone script that creates intermediate output(s).
+  - The analysis is performed in a Quarto document that reads intermediate outputs.
+  - Files in the R/ folder exclusively define functions and have no other side effects.
+  - All scripts run without errors.
 
-\[ \] The analysis runs without errors
-
-\[ \] **The analysis produces the expected output**
-
-\[ \] **Data import/cleaning is handled in its own script(s)**
+- [ ] **The analysis produces the expected output**
+  - The Quarto document performs the data analysis (moving average).
+  - The Quarto document creates a figure that is a reasonable approximation of the original.
 
 ### Organize
 
-\[ \] Raw data is contained in its own folder
+- [ ] **Data are properly organized**
+  - _Raw_ data is contained in its own folder.
+  - _Outputs_ are contained in a separate folder from raw data.
 
-\[ \] Intermediate outputs are created and saved to a separate folder from raw data
-
-\[ \] **At least one piece of functionality has been refactored into a function in its own file**
+- [ ] **Code is properly organized**
+  - At least one function is defined in a script in R/ and used elsewhere in the workflow.
+  - All code in the repo (_except_ in the scratch/ folder) is required for the analysis (i.e., no "safety blanket" code remaining)
 
 ### Document
 
-\[ \] The repo has a README that explains where to find (1) data, (2) analysis script, (3) supporting code, and (4) outputs
-
-\[ \] **The README includes a flowchart and text explaining how the analysis works**
-
-\[ \] **The code is appropriately commented**
-
-\[ \] **Variable and function names are descriptive and follow a consistent naming convention**
-
-### Scale
-
-After cloning the repo on Workbench:
-
-\[ \] Running the environment initialization script installs all required packages
-
-\[ \] The analysis script runs without errors
+- [ ] **The repo has an effective README** 
+  - A short, but descriptive title 
+    - A README’s title is set to the repository name by default - change this!
+  - A brief explanation of the repository’s purpose
+    - Paragraphs or a bulleted list are both acceptable options
+    - You may include an image or logo that represents the project
+  - A concise description of what’s housed in the repository
+    - This includes information about the repository structure or file organization 
+  - Details regarding data access
+    - Any necessary information on where data lives (e.g. is it housed in the repo, on a server, in a library/package etc.) and how to access it in order to run the code
+  - A list of authors or current contributors (for collaborative work)
+    - Consider hyperlinking collaborators’ GitHub profiles or other professional profile
+  - References 
+    - In an appropriate, consistent format, including links.
+    - Don’t forget to add references for datasets too.
+    
+- [ ] **Code follows a professional style**
+  - All code files follow a consistent style (the Air formatter automates this).
+  - The code has an appropriate amount of comments.
+    - Comments are minimized by using _meaningful variable names_ and _helper functions_.
+    - Comments are used to [explain the _why_ of code, not the _what_](https://style.tidyverse.org/functions.html#comments).
 
 ### Collaborate
 
-\[ \] **The student has provided attentive, constructive feedback in a peer review**
+- [ ] **The student has used collaborative project management tools appropriately**
+  - The final project repo has at least three closed GitHub issues.
+  - The commit history includes at least one merged branch and a resolved merge conflict.
+  - The rendered analysis is accessible via GitHub Pages.
 
-\[ \] **The student has contributed to a peer's repo by opening an issue and creating a pull request**
-
-\[ \] The repo has at least three closed GitHub issues
-
-\[ \] The commit history includes at least one merged branch and a resolved merge conflict
-
-\[ \] The rendered analysis is accessible via GitHub Pages
+- [ ] **The student has provided attentive, constructive feedback**
+  - The self-evaluation thoroughly critiques the student's work.
+    - The self-evaluation cites specific examples to describe progress towards meeting specifications.
+    - The self-evaluation creates a checklist of tasks for meeting the unmet specifications.
+  - The peer feedback offers constructive, actionable insights for the recipient.
+  
