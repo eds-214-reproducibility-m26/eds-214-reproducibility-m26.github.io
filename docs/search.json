@@ -294,27 +294,6 @@
     "text": "CLI review\n\nWhy is the command line useful?\n\nCustomizable\nAutomatable\n\nWhat’s the difference between the terminal and the shell?\nTerminal The program you type commands into\nShell The program that runs the commands\nWhat does a CLI command look like?\ncommand [options] [arguments]\npwd\nmv foo.R bar.R\nls -la data/"
   },
   {
-    "objectID": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts1",
-    "href": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts1",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Flowchart best practices\n\nWhich is quicker to understand?\n\n\n1. Read in the data\n  - There are three CSV files in the data/ folder\n  \n2. Clean the data\n  - Convert date to YYYY-MM-DD using as.Date()\n  \n3. Process the measurements\n  - The units are all consistent, but the temporal sampling isn't\n  \n4. Visualize the results\n  - I think the data frame needs to be pivoted from wide to long"
-  },
-  {
-    "objectID": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts2",
-    "href": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts2",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Flowchart best practices\n\n\n\nDo:\n\nUse visuals\nKeep it simple\nUse consistent shapes\n\n\nWhy?\n\nVisual processing is fast\nVisual memory is strong\nIdentify structures and errors"
-  },
-  {
-    "objectID": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts3",
-    "href": "course-materials/lecture-slides/lecture-day2am-slides.html#flowcharts3",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Flowchart best practices\n\n\n\nMy system:\n\n\n\nUse your own!\nConsistency is what matters"
-  },
-  {
     "objectID": "course-materials/lecture-slides/lecture-day2am-slides.html#up-next",
     "href": "course-materials/lecture-slides/lecture-day2am-slides.html#up-next",
     "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
@@ -536,14 +515,21 @@
     "href": "course-materials/interactive/interactive-day2pm.html#goals",
     "title": "READMEs, Style, and Comments",
     "section": "Goals",
-    "text": "Goals\nDuring this interactive session, you will implement each of the following in your replication project:\n\nA repository README\nThe Tidyverse Style Guide\nComments (header and inline)"
+    "text": "Goals\nDuring this interactive session, you will implement a README for your replication project."
   },
   {
     "objectID": "course-materials/interactive/interactive-day2pm.html#instructions",
     "href": "course-materials/interactive/interactive-day2pm.html#instructions",
     "title": "READMEs, Style, and Comments",
     "section": "Instructions",
-    "text": "Instructions\n\nWrite a README\nFirst, you will critique a README that your instructor wrote for an analysis.\n\nReview the six requirements for READMEs from the lecture slides.\nRead the README for the GitHub repo found here.\nCritique the README according to the requirements1. Write these down - I will call on a few students randomly to share.\n\nNow, it’s your turn to implement a README in your replication project repo.\n\nCreate a file in your project root called README.md.\nFill out the README to describe your project.\n\n\n\nAdopt the Tidyverse Style Guide\nAs with file organization, how you style your code is less important than applying a consistent style. A principal benefit of adopting the Tidyverse Style Guide is you get to bypass the work of coming up with your own rules and devote that energy to your analysis, instead.\n\nQuickly skim sections 2-5 of the style guide to familiarize yourself with the content and format.\nChoose three lines/chunks in your analysis code to revise according to a style guide rule. Two rules must be from chapter 2 Syntax, one rule must be from a different chapter. For example, you could:\n\nWrap a long function call (rule 2.4.3)\nReplace single with double quotes (rule 2.9.1)\nAdd whitespace to a pipe (rule 4.2)\n\n\n\n\nAdd comments\nThere are several different types of comments that are important for documenting an analysis. Today, you’ll add header and inline comments. You’ll add a third type, function comments, tomorrow.\nRemember, comments should always describe why not what. As you gain experience coding, the functionality of code (the what) should become self-evident. But the reason (the why) you chose to do something in a particular way may not be.\nThere is a subjective balance between over- and under-commenting. Make your best attempt in this session. You’ll have opportunities for self-assessment and peer feedback later in the week.\n\nAdd header comments to your spaghetti script. The comments should include:\nPurpose of the script\nThe authors\nA contact email\nAdd 1-2 inline comments to your spaghetti script. Write your inline comments to describe a why, not a what. Examples of why include:\nThe justification for a threshold value\nExplaining an edge case that needs special handling\nSeparate from your spaghetti script, make a note of who the target audience is for your comments and how your comments would help them. I will randomly call on two students to share."
+    "text": "Instructions\nThe specification for your project’s README says:\n\nThe repo has an effective README\n\nA short, but descriptive title\n\nA README’s title is set to the repository name by default - change this!\n\nA brief explanation of the repository’s purpose\n\nParagraphs or a bulleted list are both acceptable options\nYou may include an image or logo that represents the project\n\nA concise description of what’s housed in the repository\n\nThis includes information about the repository structure or file organization\n\nDetails regarding data access\n\nAny necessary information on where data lives (e.g. is it housed in the repo, on a server, in a library/package etc.) and how to access it in order to run the code\n\nA list of authors or current contributors (for collaborative work)\n\nConsider hyperlinking collaborators’ GitHub profiles or other professional profile\n\nReferences\n\nIn an appropriate, consistent format, including links.\nDon’t forget to add references for datasets too.\n\n\n\nCreate a README for your project following this specification.\n\n\n\n\n\n\nNote\n\n\n\nOne bullet point in the spec says “A concise description of what’s housed in the repository”. At this point in the week, your repo has barely been filled out, so there’s not much do yet. You’ll keep adding to your README to fulfill this requirement as the course progresses."
+  },
+  {
+    "objectID": "course-materials/interactive/interactive-day2pm.html#bonus",
+    "href": "course-materials/interactive/interactive-day2pm.html#bonus",
+    "title": "READMEs, Style, and Comments",
+    "section": "Bonus",
+    "text": "Bonus\nIf you’re done with your repo’s README, create a README in your data/ folder that describes each file’s contents and the columns contained within (i.e., a data dictionary)."
   },
   {
     "objectID": "course-materials/interactive/interactive-day2pm.html#recap",
@@ -551,13 +537,6 @@
     "title": "READMEs, Style, and Comments",
     "section": "Recap",
     "text": "Recap\nIn this interactive session you gained practical experience documenting your workflow. You created a repo for your analysis, formatted your code according to a style guide, and added comments to clarify your script. These changes make it easier for your target audience to comprehend your workflow - a key baseline for reproducibility."
-  },
-  {
-    "objectID": "course-materials/interactive/interactive-day2pm.html#footnotes",
-    "href": "course-materials/interactive/interactive-day2pm.html#footnotes",
-    "title": "READMEs, Style, and Comments",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nBe nice↩︎"
   },
   {
     "objectID": "course-materials/interactive/interactive-day1pm.html",
@@ -1229,14 +1208,14 @@
     "href": "course-materials/interactive/interactive-day2am.html#instructions",
     "title": "Navigate the Server",
     "section": "Instructions",
-    "text": "Instructions\n\nConnect to Workbench with the CLI1\n\nConnect to campus VPN.\nOpen up Terminal (mac) or GitBash (windows)\nRun the following command: ssh {username}@workbench-1.bren.ucsb.edu\nType in your Bren password\nYou’ll know if you connected successfully if the last line says {username}@workbench-1 like the picture below.\n\n\n\n\nConfigure git2\nConfigure your git user name and email.\ngit config --global user.name \"Jane Doe\"\ngit config --global user.email janedoe@example.com\nTell git to hold on to your GitHub Personal Access Token between connections.\ngit config --global credential.helper 'cache --timeout=10000000'\nCheck that your configuration looks right.\ngit config --list --global\n\n\nCheckpoint 1\nNow that you’ve connected to Workbench with the CLI and configured git, answer the following questions.\nQ1: What directory are you in?\nQ2: Are there any files in your directory?\nQ3: There’s a folder in Workbench’s root called courses. How would you look at the contents of that folder?\n\n\nConnect to Workbench with the RStudio GUI\n\nOpen your browser and navigate to https://workbench-1.bren.ucsb.edu.\nLog in with Bren credentials.\nStart an RStudio session by selecting “New Session”. It may take a few seconds to start.\n\nYou should now see RStudio in your browser as below.\n\n\n\nConfigure GitHub\n\nReturn to the Workbench RStudio interface.\nIn the console, run install.packages(\"usethis\").\nThen, run usethis::create_github_token().\nThe GitHub PAT dialog will appear in your browser. This should be familiar, you’ve done this before on your computer.\nCreate your PAT and set your GitHub credentials on Workbench by running gitcreds::gitcreds_set().\nRun usethis::git_sitrep() and verify your git and GitHub configurations are complete.\n\n\n\nClone your repo\n\nNavigate to your EDS 214 project repo on GitHub. Copy the URL.\nReturn to the Workbench RStudio interface. Create a new RStudio project from your GitHub repo.\n\n\n\nCheckpoint 2\nSwitch to the terminal you used to connect to Workbench with the CLI. Verify your repo’s files are now in your home directory.\n\n\nCreate a merge conflict\nMerge conflicts occur when the same line of code in a repository has been edited in two different places. One way to generate a merge conflict is when you’re editing the same repo from two places (e.g., your personal computer and the remote server). Another way is when two people are working on the same code base simultaneously. Both of these are likely to happen during your capstone!\nMerge conflicts look scary, but they are a necessary phenomenon in data science. Today you’ll create a conflict, tomorrow you’ll fix it.\n\nEdit a line on the remote server\n\nChoose a line in your spaghetti code that you wrote yesterday and edit it. You can change the name of a variable, for example.\nCommit your change using the Git pane.\nPush the change to GitHub.\n\n\n\nEdit the same line locally\n\nOpen your EDS 214 project in RStudio locally (not on Workbench). Find the same line of code and edit it in a different way. If you changed a variable name on the remote server, for example, change it to something else.\nCommit your change.\nPush.\n\n\n\nUh oh!\nWhen you push the second time, you’ll see an error like the one below.\nTo https://github.com/[username]/[repo]\n ! [rejected]        HEAD -&gt; main (fetch first)\nerror: failed to push some refs to 'https://github.com/[username]/[repo]'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\nThis is a good error! It prevents you from accidentally overwriting your own or your collaborator’s work. Git calls this a merge conflict, and we’ll cover how to fix them tomorrow."
+    "text": "Instructions\n\nConnect to Workbench with the CLI1\n\nConnect to campus VPN.\nOpen up Terminal (mac) or GitBash (windows)\nRun the following command: ssh {username}@workbench-1.bren.ucsb.edu\nType in your Bren password\nYou’ll know if you connected successfully if the last line says {username}@workbench-1 like the picture below.\n\n\n\n\nConfigure git2\nConfigure your git user name and email.\ngit config --global user.name \"Jane Doe\"\ngit config --global user.email janedoe@example.com\nTell git to hold on to your GitHub Personal Access Token between connections.\ngit config --global credential.helper 'cache --timeout=10000000'\nCheck that your configuration looks right.\ngit config --list --global\n\n\nCheckpoint 1\nNow that you’ve connected to Workbench with the CLI and configured git, answer the following questions.\nQ1: What directory are you in?\nQ2: Are there any files in your directory?\nQ3: There’s a folder in Workbench’s root called courses. How would you look at the contents of that folder?\n\n\nConnect to Workbench with the Positron GUI\n\nOpen your browser and navigate to https://workbench-1.bren.ucsb.edu.\nLog in with Bren credentials.\nStart an Positron session by selecting “New Session”. It may take a few seconds to start.\n\nYou should now see Positron in your browser as below.\n\n\n\nConfigure GitHub\n\nIn the Workbench Positron interface, at the console, run usethis::create_github_token() to create a GitHub PAT.\nThe GitHub PAT dialog will appear in your browser. Give it a name and leave the expiration at 30 days. Click the green Generate token button and copy the token.\nSet your GitHub credentials on Workbench by running gitcreds::gitcreds_set(). Use the token you copied in the last step.\nRun usethis::git_sitrep() and verify your git and GitHub configurations are complete.\n\n\n\nClone your repo\n\nNavigate to your EDS 214 project repo on GitHub. Copy the URL.\nReturn to the Workbench Positron interface. At the terminal, create a new directory called EDS214.\nChange directory into EDS214 and clone your project repo there.\n\n\n\nCheckpoint 2\nSwitch to the terminal you used to connect to Workbench with the CLI. Verify your repo’s files are now in your home directory.\n\n\nCreate a merge conflict\nMerge conflicts occur when the same line of code in a repository has been edited in two different places. One way to generate a merge conflict is when you’re editing the same repo from two places (e.g., your personal computer and the remote server). Another way is when two people are working on the same code base simultaneously. Both of these are likely to happen during your capstone!\nMerge conflicts look scary, but they are a necessary phenomenon in data science. Today you’ll create a conflict, tomorrow you’ll fix it.\n\nEdit a line on the remote server\n\nChoose a line in your spaghetti code that you wrote yesterday and edit it. You can change the name of a variable, for example.\nCommit your change using the Git pane.\nPush the change to GitHub.\n\n\n\nEdit the same line locally\n\nOpen your EDS 214 project in Positron locally (not on Workbench). Find the same line of code and edit it in a different way. If you changed a variable name on the remote server, for example, change it to something else.\nCommit your change.\nPush.\n\n\n\nUh oh!\nWhen you push the second time, you’ll see an error like the one below.\nTo https://github.com/[username]/[repo]\n ! [rejected]        HEAD -&gt; main (fetch first)\nerror: failed to push some refs to 'https://github.com/[username]/[repo]'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\nThis is a good error! It prevents you from accidentally overwriting your own or your collaborator’s work. Git calls this a merge conflict, and we’ll cover how to fix them tomorrow."
   },
   {
     "objectID": "course-materials/interactive/interactive-day2am.html#recap",
     "href": "course-materials/interactive/interactive-day2am.html#recap",
     "title": "Navigate the Server",
     "section": "Recap",
-    "text": "Recap\nThe Workbench remote server grants you access to greater computational resources and is a platform for collaboration that you’ll use extensively in your capstone. Today, you learned how to:\n\nUse ssh to connect to Workbench (the CLI)\nConfigure git and GitHub so you can keep getting the benefits of version control\nUse RStudio on the server directly through your browser"
+    "text": "Recap\nThe Workbench remote server grants you access to greater computational resources and is a platform for collaboration that you’ll use extensively in your capstone. Today, you learned how to:\n\nUse ssh to connect to Workbench (the CLI)\nConfigure git and GitHub so you can keep getting the benefits of version control\nUse Posiitron on the server directly through your browser"
   },
   {
     "objectID": "course-materials/interactive/interactive-day2am.html#footnotes",
@@ -1474,7 +1453,7 @@
     "href": "course-materials/lecture-slides/lecture-day2pm-slides.html#readme-documentation",
     "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
     "section": "",
-    "text": "README Documentation\n\nTypical README contents\n\nA short, but descriptive, title\nA brief explanation of the repository’s purpose\nA concise description of what’s housed in the repository\nDetails regarding data access\nA list of authors or current contributors (for collaborative work)\nReferences"
+    "text": "README Documentation\n\nTypical README contents\n\nA short, but descriptive title\nA brief explanation of the repository’s purpose\nA concise description of what’s housed in the repository\nDetails regarding data access\nA list of authors or current contributors (for collaborative work)\nReferences"
   },
   {
     "objectID": "course-materials/lecture-slides/lecture-day2pm-slides.html#code-comments",
@@ -1489,27 +1468,6 @@
     "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
     "section": "",
     "text": "Code Style\n\nReadability → Comprehension → Reproducibility\nConsistency is key! (Just like workflow folder organization)\nKey considerations:\n\nObject naming conventions\nSpacing and layout\nWriting and calling functions\nComments!\n\n\nTidyverse Style Guide"
-  },
-  {
-    "objectID": "course-materials/lecture-slides/lecture-day2pm-slides.html#documentation-scavenger-hunt",
-    "href": "course-materials/lecture-slides/lecture-day2pm-slides.html#documentation-scavenger-hunt",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Documentation Scavenger Hunt\n\nInstructions\n\nForm groups of 3\nPick a published repository from yesterday\n\n\nhttps://github.com/kelpecosystems/global_kelp_time_series\nhttps://github.com/bencecc/ReefFishStability/tree/v1\nhttps://github.com/NCEAS/ca-mpa\n\n\nFind examples of READMEs, comments (header, inline, and function), and coding style in each repo\n\nNote: not every repo will have all of these!\n\nI will call on three groups to share"
-  },
-  {
-    "objectID": "course-materials/lecture-slides/lecture-day2pm-slides.html#roxygen1",
-    "href": "course-materials/lecture-slides/lecture-day2pm-slides.html#roxygen1",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Roxygen\n\nRoxygen is a special commenting system for R functions.\n#' Norm of the jerk vector\n#'\n#' Uses Savitzky-Golay filtering to de-noise before differentiating acceleration\n#'\n#' @param A Tri-axial acceleration (n x 3 matrix)\n#' @param fs Sampling rate (Hz)\n#' @param p Order of Savitzky-Golay filter (3 by default)\n#' @param n Window size of Savitzky-Golay filter (11 by default)\n#'\n#' @return Norm of the jerk vector of A\n#' @export\njerk &lt;- function(A, fs, p = 3, n = 11) {\n  n &lt;- n + 1 - n %% 2\n  apply(A, 2, function(axis) signal::sgolayfilt(axis, p, n, m = 1))\n}"
-  },
-  {
-    "objectID": "course-materials/lecture-slides/lecture-day2pm-slides.html#roxygen2",
-    "href": "course-materials/lecture-slides/lecture-day2pm-slides.html#roxygen2",
-    "title": "EDS 214: Analytical Workflows and Scientific Reproducibility",
-    "section": "",
-    "text": "Roxygen\n\nRoxygen is a special commenting system for R functions."
   },
   {
     "objectID": "course-materials/lecture-slides/lecture-day2pm-slides.html#documentation-recap",

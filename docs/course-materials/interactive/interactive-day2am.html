@@ -226,7 +226,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#connect-to-workbench-with-the-cli1" id="toc-connect-to-workbench-with-the-cli1" class="nav-link" data-scroll-target="#connect-to-workbench-with-the-cli1">Connect to Workbench with the CLI</a></li>
   <li><a href="#configure-git2" id="toc-configure-git2" class="nav-link" data-scroll-target="#configure-git2">Configure git</a></li>
   <li><a href="#checkpoint-1" id="toc-checkpoint-1" class="nav-link" data-scroll-target="#checkpoint-1">Checkpoint 1</a></li>
-  <li><a href="#connect-to-workbench-with-the-rstudio-gui" id="toc-connect-to-workbench-with-the-rstudio-gui" class="nav-link" data-scroll-target="#connect-to-workbench-with-the-rstudio-gui">Connect to Workbench with the RStudio GUI</a></li>
+  <li><a href="#connect-to-workbench-with-the-positron-gui" id="toc-connect-to-workbench-with-the-positron-gui" class="nav-link" data-scroll-target="#connect-to-workbench-with-the-positron-gui">Connect to Workbench with the Positron GUI</a></li>
   <li><a href="#configure-github" id="toc-configure-github" class="nav-link" data-scroll-target="#configure-github">Configure GitHub</a></li>
   <li><a href="#clone-your-repo" id="toc-clone-your-repo" class="nav-link" data-scroll-target="#clone-your-repo">Clone your repo</a></li>
   <li><a href="#checkpoint-2" id="toc-checkpoint-2" class="nav-link" data-scroll-target="#checkpoint-2">Checkpoint 2</a></li>
@@ -294,24 +294,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Q2:</strong> Are there any files in your directory?</p>
 <p><strong>Q3:</strong> There’s a folder in Workbench’s root called <code>courses</code>. How would you look at the contents of that folder?</p>
 </section>
-<section id="connect-to-workbench-with-the-rstudio-gui" class="level3">
-<h3 class="anchored" data-anchor-id="connect-to-workbench-with-the-rstudio-gui">Connect to Workbench with the RStudio GUI</h3>
+<section id="connect-to-workbench-with-the-positron-gui" class="level3">
+<h3 class="anchored" data-anchor-id="connect-to-workbench-with-the-positron-gui">Connect to Workbench with the Positron GUI</h3>
 <ol type="1">
 <li>Open your browser and navigate to <a href="https://workbench-1.bren.ucsb.edu" class="uri">https://workbench-1.bren.ucsb.edu</a>.</li>
 <li>Log in with Bren credentials.</li>
-<li>Start an RStudio session by selecting “New Session”. It may take a few seconds to start.</li>
+<li>Start an Positron session by selecting “New Session”. It may take a few seconds to start.</li>
 </ol>
-<p>You should now see RStudio in your browser as below.</p>
-<p><img src="images/clipboard-2379238567.png" class="img-fluid"></p>
+<p>You should now see Positron in your browser as below.</p>
+<p><img src="images/positron-workbench.png" class="img-fluid"></p>
 </section>
 <section id="configure-github" class="level3">
 <h3 class="anchored" data-anchor-id="configure-github">Configure GitHub</h3>
 <ol type="1">
-<li>Return to the Workbench RStudio interface.</li>
-<li>In the console, run <code>install.packages("usethis")</code>.</li>
-<li>Then, run <code>usethis::create_github_token()</code>.</li>
-<li>The GitHub PAT dialog will appear in your browser. This should be familiar, you’ve done this before on your computer.</li>
-<li>Create your PAT and set your GitHub credentials on Workbench by running <code>gitcreds::gitcreds_set()</code>.</li>
+<li>In the Workbench Positron interface, at the console, run <code>usethis::create_github_token()</code> to create a GitHub PAT.</li>
+<li>The GitHub PAT dialog will appear in your browser. Give it a name and leave the expiration at 30 days. Click the green <strong>Generate token</strong> button and copy the token.</li>
+<li>Set your GitHub credentials on Workbench by running <code>gitcreds::gitcreds_set()</code>. Use the token you copied in the last step.</li>
 <li>Run <code>usethis::git_sitrep()</code> and verify your git and GitHub configurations are complete.</li>
 </ol>
 </section>
@@ -319,7 +317,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="anchored" data-anchor-id="clone-your-repo">Clone your repo</h3>
 <ol type="1">
 <li>Navigate to your EDS 214 project repo on GitHub. Copy the URL.</li>
-<li>Return to the Workbench RStudio interface. Create a new RStudio project from your GitHub repo.</li>
+<li>Return to the Workbench Positron interface. At the terminal, create a new directory called <strong>EDS214</strong>.</li>
+<li>Change directory into EDS214 and clone your project repo there.</li>
 </ol>
 </section>
 <section id="checkpoint-2" class="level3">
@@ -341,7 +340,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="edit-the-same-line-locally" class="level4">
 <h4 class="anchored" data-anchor-id="edit-the-same-line-locally">Edit the same line locally</h4>
 <ol type="1">
-<li>Open your EDS 214 project in RStudio locally (<em>not</em> on Workbench). Find the same line of code and edit it in a different way. If you changed a variable name on the remote server, for example, change it to something else.</li>
+<li>Open your EDS 214 project in Positron locally (<em>not</em> on Workbench). Find the same line of code and edit it in a different way. If you changed a variable name on the remote server, for example, change it to something else.</li>
 <li>Commit your change.</li>
 <li>Push.</li>
 </ol>
@@ -367,7 +366,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.</code
 <ul>
 <li><p>Use <code>ssh</code> to connect to Workbench (the CLI)</p></li>
 <li><p>Configure git and GitHub so you can keep getting the benefits of version control</p></li>
-<li><p>Use RStudio <em>on the server</em> directly through your browser</p></li>
+<li><p>Use Posiitron <em>on the server</em> directly through your browser</p></li>
 </ul>
 
 

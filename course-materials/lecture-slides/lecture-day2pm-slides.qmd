@@ -140,9 +140,9 @@ bibliography: references.bib
 
 [Typical README contents]{.body-text-l}
 
-1. A short, but descriptive, title 
-2. A brief explanation of the repository's purpose
-3. A concise description of what's housed in the repository
+1. A short, but descriptive title
+2. A brief explanation of the repository’s purpose
+3. A concise description of what’s housed in the repository
 4. Details regarding data access
 5. A list of authors or current contributors (for collaborative work)
 6. References
@@ -189,70 +189,6 @@ bibliography: references.bib
 * Comments!
 
 ![Tidyverse Style Guide](https://style.tidyverse.org/)
-
----
-
-## {#documentation-scavenger-hunt data-menu-title="Documentation Scavenger Hunt"} 
-
-[Documentation Scavenger Hunt]{.slide-title}
-
-<hr>
-
-[Instructions]{.body-text-l}
-
-1. Form groups of 3
-
-2. Pick a published repository from yesterday
-
--   <https://github.com/kelpecosystems/global_kelp_time_series>
--   <https://github.com/bencecc/ReefFishStability/tree/v1>
--   <https://github.com/NCEAS/ca-mpa>
-
-3. Find examples of READMEs, comments (header, inline, and function), and coding style in each repo
-
-**Note: not every repo will have all of these!**
-
-4. I will call on three groups to share
-
----
-
-## {#roxygen1 data-menu-title="Roxygen"} 
-
-[Roxygen]{.slide-title}
-
-<hr>
-
-Roxygen is a special commenting system for R functions.
-
-```r
-#' Norm of the jerk vector
-#'
-#' Uses Savitzky-Golay filtering to de-noise before differentiating acceleration
-#'
-#' @param A Tri-axial acceleration (n x 3 matrix)
-#' @param fs Sampling rate (Hz)
-#' @param p Order of Savitzky-Golay filter (3 by default)
-#' @param n Window size of Savitzky-Golay filter (11 by default)
-#'
-#' @return Norm of the jerk vector of A
-#' @export
-jerk <- function(A, fs, p = 3, n = 11) {
-  n <- n + 1 - n %% 2
-  apply(A, 2, function(axis) signal::sgolayfilt(axis, p, n, m = 1))
-}
-```
-
----
-
-## {#roxygen2 data-menu-title="Roxygen"} 
-
-[Roxygen]{.slide-title}
-
-<hr>
-
-Roxygen is a special commenting system for R functions.
-
-![](images/day2/function-doc.png){height="500"}
 
 ---
 

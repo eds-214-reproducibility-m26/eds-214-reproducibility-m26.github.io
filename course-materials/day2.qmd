@@ -9,8 +9,8 @@ bibliography: references.bib
 
 | {{< session >}} | {{< lecture >}} | {{< interactive >}} | {{< reflection >}} |
 |------------------|------------------|------------------|------------------|
-| Morning | [Command line and remote server](lecture-slides/lecture-day2am-slides.qmd){target="_blank"} | [Navigate the server](interactive/interactive-day2am.qmd) | Server vs local |
-| Afternoon | [Documentation](lecture-slides/lecture-day2pm-slides.qmd){target="_blank"} | [READMEs, style, and comments](interactive/interactive-day2pm.qmd) | Course support |
+| Morning | [Command line and remote server](lecture-slides/lecture-day2am-slides.qmd){target="_blank"} | [Navigate the server](interactive/interactive-day2am.qmd) | [Server vs local](https://forms.gle/uQKz7moQ54AA8wVx6){target="_blank"} |
+| Afternoon | [Documentation](lecture-slides/lecture-day2pm-slides.qmd){target="_blank"} | [READMEs, style, and comments](interactive/interactive-day2pm.qmd) | [Course support](https://forms.gle/pDGL8hrys1DLSfJY7){target="_blank"} |
 
 : {.hover .bordered}
 

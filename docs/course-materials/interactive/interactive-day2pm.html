@@ -187,12 +187,8 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
-  <li><a href="#instructions" id="toc-instructions" class="nav-link" data-scroll-target="#instructions">Instructions</a>
-  <ul class="collapse">
-  <li><a href="#write-a-readme" id="toc-write-a-readme" class="nav-link" data-scroll-target="#write-a-readme">Write a README</a></li>
-  <li><a href="#adopt-the-tidyverse-style-guide" id="toc-adopt-the-tidyverse-style-guide" class="nav-link" data-scroll-target="#adopt-the-tidyverse-style-guide">Adopt the Tidyverse Style Guide</a></li>
-  <li><a href="#add-comments" id="toc-add-comments" class="nav-link" data-scroll-target="#add-comments">Add comments</a></li>
-  </ul></li>
+  <li><a href="#instructions" id="toc-instructions" class="nav-link" data-scroll-target="#instructions">Instructions</a></li>
+  <li><a href="#bonus" id="toc-bonus" class="nav-link" data-scroll-target="#bonus">Bonus</a></li>
   <li><a href="#recap" id="toc-recap" class="nav-link" data-scroll-target="#recap">Recap</a></li>
   </ul>
 </nav>
@@ -216,58 +212,60 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="goals" class="level2">
 <h2 class="anchored" data-anchor-id="goals">Goals</h2>
-<p>During this interactive session, you will implement each of the following in your replication project:</p>
-<ul>
-<li><p>A repository README</p></li>
-<li><p>The Tidyverse Style Guide</p></li>
-<li><p>Comments (header and inline)</p></li>
-</ul>
+<p>During this interactive session, you will implement a <strong>README</strong> for your replication project.</p>
 </section>
 <section id="instructions" class="level2">
 <h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
-<section id="write-a-readme" class="level3">
-<h3 class="anchored" data-anchor-id="write-a-readme">Write a README</h3>
-<p>First, you will critique a README that your instructor wrote for an analysis.</p>
-<ol type="1">
-<li>Review the six requirements for READMEs from the lecture slides.</li>
-<li>Read the README for the GitHub repo found <a href="https://github.com/FlukeAndFeather/antwincomm">here</a>.</li>
-<li>Critique the README according to the requirements<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>. Write these down - I will call on a few students randomly to share.</li>
-</ol>
-<p>Now, it’s your turn to implement a README in your replication project repo.</p>
-<ol type="1">
-<li>Create a file in your project root called README.md.</li>
-<li>Fill out the README to describe your project.</li>
-</ol>
+<p>The specification for your project’s README says:</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><strong>The repo has an effective README</strong></label>
+<ul>
+<li>A short, but descriptive title
+<ul>
+<li>A README’s title is set to the repository name by default - change this!</li>
+</ul></li>
+<li>A brief explanation of the repository’s purpose
+<ul>
+<li>Paragraphs or a bulleted list are both acceptable options</li>
+<li>You may include an image or logo that represents the project</li>
+</ul></li>
+<li>A concise description of what’s housed in the repository
+<ul>
+<li>This includes information about the repository structure or file organization</li>
+</ul></li>
+<li>Details regarding data access
+<ul>
+<li>Any necessary information on where data lives (e.g.&nbsp;is it housed in the repo, on a server, in a library/package etc.) and how to access it in order to run the code</li>
+</ul></li>
+<li>A list of authors or current contributors (for collaborative work)
+<ul>
+<li>Consider hyperlinking collaborators’ GitHub profiles or other professional profile</li>
+</ul></li>
+<li>References
+<ul>
+<li>In an appropriate, consistent format, including links.</li>
+<li>Don’t forget to add references for datasets too.</li>
+</ul></li>
+</ul></li>
+</ul>
+<p>Create a README for your project following this specification.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>One bullet point in the spec says “A concise description of what’s housed in the repository”. At this point in the week, your repo has barely been filled out, so there’s not much do <em>yet</em>. You’ll keep adding to your README to fulfill this requirement as the course progresses.</p>
+</div>
+</div>
 </section>
-<section id="adopt-the-tidyverse-style-guide" class="level3">
-<h3 class="anchored" data-anchor-id="adopt-the-tidyverse-style-guide">Adopt the Tidyverse Style Guide</h3>
-<p>As with file organization, <em>how</em> you style your code is less important than applying a <em>consistent</em> style. A principal benefit of adopting the <a href="https://style.tidyverse.org">Tidyverse Style Guide</a> is you get to bypass the work of coming up with your own rules and devote that energy to your analysis, instead.</p>
-<ol type="1">
-<li>Quickly skim sections 2-5 of the style guide to familiarize yourself with the content and format.</li>
-<li>Choose three lines/chunks in your analysis code to revise according to a style guide rule. <strong>Two rules must be from chapter 2 Syntax, one rule must be from a different chapter.</strong> For example, you could:
-<ol type="1">
-<li>Wrap a long function call (rule 2.4.3)</li>
-<li>Replace single with double quotes (rule 2.9.1)</li>
-<li>Add whitespace to a pipe (rule 4.2)</li>
-</ol></li>
-</ol>
-</section>
-<section id="add-comments" class="level3">
-<h3 class="anchored" data-anchor-id="add-comments">Add comments</h3>
-<p>There are several different types of comments that are important for documenting an analysis. Today, you’ll add <em>header</em> and <em>inline</em> comments. You’ll add a third type, <em>function</em> comments, tomorrow.</p>
-<p>Remember, comments should always describe <em>why</em> not <em>what.</em> As you gain experience coding, the functionality of code (the <em>what</em>) should become self-evident. But the reason (the <em>why</em>) you chose to do something in a particular way may not be.</p>
-<p>There is a subjective balance between over- and under-commenting. Make your best attempt in this session. You’ll have opportunities for self-assessment and peer feedback later in the week.</p>
-<ol type="1">
-<li><p>Add header comments to your spaghetti script. The comments should include:</p>
-<p>Purpose of the script</p>
-<p>The authors</p>
-<p>A contact email</p></li>
-<li><p>Add 1-2 inline comments to your spaghetti script. Write your inline comments to describe a <em>why</em>, not a <em>what</em>. Examples of <em>why</em> include:</p>
-<p>The justification for a threshold value</p>
-<p>Explaining an edge case that needs special handling</p></li>
-<li><p>Separate from your spaghetti script, make a note of who the target audience is for your comments and how your comments would help them. I will randomly call on two students to share.</p></li>
-</ol>
-</section>
+<section id="bonus" class="level2">
+<h2 class="anchored" data-anchor-id="bonus">Bonus</h2>
+<p>If you’re done with your repo’s README, create a README in your <strong>data/</strong> folder that describes each file’s contents and the columns contained within (i.e., a <em>data dictionary</em>).</p>
 </section>
 <section id="recap" class="level2">
 <h2 class="anchored" data-anchor-id="recap">Recap</h2>
@@ -276,13 +274,7 @@ ul.task-list li input[type="checkbox"] {
 
 </section>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p>Be nice<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-</ol>
-</section></div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
