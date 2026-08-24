@@ -33,12 +33,12 @@ website:
       - icon: github
         menu:
           - text: Source Code
-            url: https://github.com/UCSB-MEDS/EDS-website-template
+            url: https://github.com/eds-214-reproducibility-m26/eds-214-reproducibility-m26.github.io
           - text: Report a Bug
-            url: https://github.com/UCSB-MEDS/EDS-website-template/issues
+            url: https://github.com/eds-214-reproducibility-m26/eds-214-reproducibility-m26.github.io/issues
   page-footer:
     background: dark
-    right: This website is built with [{{< fa brands github title="the github octocat logo" >}}](https://github.com/UCSB-MEDS/EDS-website-template) and [Quarto](https://quarto.org/)
+    right: This website is built with [{{< fa brands github title="the github octocat logo" >}}](https://github.com/eds-214-reproducibility-m26/eds-214-reproducibility-m26.github.io) and [Quarto](https://quarto.org/)
     left: This work is licensed under CC BY-NC 4.0. 
 
 extensions:
