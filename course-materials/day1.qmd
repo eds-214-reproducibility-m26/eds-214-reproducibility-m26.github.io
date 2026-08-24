@@ -9,8 +9,8 @@ bibliography: references.bib
 
 | {{< session >}} | {{< lecture >}} | {{< interactive >}} | {{< reflection >}} |
 |------------------|------------------|------------------|------------------|
-| Morning | [Reproducible workflows](lecture-slides/lecture-day1am-slides.qmd){target="_blank"} | [Plan an analysis](interactive/interactive-day1am.qmd) | [Go with the flow](https://docs.google.com/forms/d/e/1FAIpQLSeVsArDHV_xYWqMBDpOjwLjyxSuCYFk1hYrSJpiKFJcbj97XA/viewform?usp=header){target="_blank"} |
-| Afternoon | [Workflow organization](lecture-slides/lecture-day1pm-slides.qmd){target="_blank"} | [Make spaghetti](interactive/interactive-day1pm.qmd) | [Course goals](https://docs.google.com/forms/d/e/1FAIpQLSdTxZgclPReSe2saxTC0Xrn1xP7NiufYyPuchTXVhOcQpHbZg/viewform?usp=publish-editor){target="_blank"} |
+| Morning | [Reproducible workflows](lecture-slides/lecture-day1am-slides.qmd){target="_blank"} | [Plan an analysis](interactive/interactive-day1am.qmd) | [Go with the flow](https://forms.gle/p8kQcw2GxY3FErup6){target="_blank"} |
+| Afternoon | [Workflow organization](lecture-slides/lecture-day1pm-slides.qmd){target="_blank"} | [Make spaghetti](interactive/interactive-day1pm.qmd) | [Course goals](https://forms.gle/An9uxxfCnvvPFFkn7){target="_blank"} |
 
 : {.hover .bordered}
 
