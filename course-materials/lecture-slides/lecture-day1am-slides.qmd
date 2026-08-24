@@ -252,7 +252,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| Monday | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| Tuesday | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| Wednesday | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| Thursday | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| Friday | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 ---
 
@@ -262,7 +268,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule1.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| [**Monday**]{style="color:#78A540;"} | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| Tuesday | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| Wednesday | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| Thursday | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| Friday | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 * Introduction to workflows and reproducibility
 * Begin working on your final project!
@@ -275,7 +287,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule2.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| Monday | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| [**Tuesday**]{style="color:#78A540;"} | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| Wednesday | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| Thursday | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| Friday | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 * Command line interfaces, remote server (Workbench)
 * Documentation - purpose, audience, flavors
@@ -288,7 +306,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule3.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| Monday | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| Tuesday | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| [**Wednesday**]{style="color:#78A540;"} | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| Thursday | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| Friday | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 * Advanced git and GitHub functionality for collaboration
 * Apply what you've learned to your final project
@@ -301,7 +325,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule4.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| Monday | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| Tuesday | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| Wednesday | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| [**Thursday**]{style="color:#78A540;"} | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| Friday | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 * Final project drafts completed
 * Self assessment and peer feedback
@@ -314,7 +344,13 @@ Take 5 minutes to look at the course syllabus.
 
 <hr>
 
-![Course schedule for EDS 214](images/schedule5.png){width="100%"}
+| Day | AM | PM |
+|---|---|---|
+| Monday | **Lecture:** Reproducible workflows<br>**Interactive:** Plan an analysis | **Lecture:** Workflow organization<br>**Interactive:** Make spaghetti |
+| Tuesday | **Lecture:** Command line and remote server<br>**Interactive:** Navigate the server | **Lecture:** Documentation<br>**Interactive:** READMEs, comments, and style |
+| Wednesday | **Lecture:** Version control with git<br>**Interactive:** git branching | **Lecture:** Collaboration with GitHub<br>**Interactive:** Refactor a function |
+| Thursday | **Lecture:** Draft Quarto analysis<br>**Interactive:** Self assessment | **Lecture:** Peer feedback and contributions<br>**Interactive:** Open work time |
+| [**Friday**]{style="color:#78A540;"} | **Lecture:** Meet your next instructor<br>**Interactive:** Final project submission | **Lecture:** Instructor feedback<br>**Interactive:** Project wrap-up |
 
 * Final project submission and instructor feedback
 * Course wrap up
