@@ -1201,7 +1201,7 @@
     "href": "course-materials/interactive/interactive-day2am.html#goals",
     "title": "Navigate the Server",
     "section": "Goals",
-    "text": "Goals\nIn this session you’re going to use the CLI and RStudio Workbench on the remote server. Along the way, you’ll learn how to:\n\nConnect to Workbench with the CLI\nConfigure git and GitHub remotely\nInteract with the server version of RStudio\n\nYou’re also going to create your first merge conflict - an inevitable challenge in coding collaborations. Tomorrow, you’ll learn how to resolve the conflict."
+    "text": "Goals\nIn this session you’re going to use the CLI and Positron Workbench on the remote server. Along the way, you’ll learn how to:\n\nConnect to Workbench with the CLI\nConfigure git and GitHub remotely\nInteract with the server version of Positron\n\nYou’re also going to create your first merge conflict - an inevitable challenge in coding collaborations. Tomorrow, you’ll learn how to resolve the conflict."
   },
   {
     "objectID": "course-materials/interactive/interactive-day2am.html#instructions",

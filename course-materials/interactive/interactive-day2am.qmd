@@ -18,13 +18,13 @@ Compared to your personal computer, remote servers can be *beefy*. They let you 
 
 ## Goals
 
-In this session you're going to use the CLI and RStudio Workbench on the remote server. Along the way, you'll learn how to:
+In this session you're going to use the CLI and Positron Workbench on the remote server. Along the way, you'll learn how to:
 
 -   Connect to Workbench with the CLI
 
 -   Configure git and GitHub remotely
 
--   Interact with the server version of RStudio
+-   Interact with the server version of Positron
 
 You're also going to create your first *merge conflict* - an inevitable challenge in coding collaborations. Tomorrow, you'll learn how to resolve the conflict.
 
