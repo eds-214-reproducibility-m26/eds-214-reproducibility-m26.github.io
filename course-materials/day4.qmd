@@ -11,7 +11,7 @@ No lectures today! All interactive sessions.
 
 | {{< session >}} | {{< interactive >}} | {{< interactive >}} | {{< reflection >}} |
 |------------------|------------------|------------------|------------------|
-| Morning | [Draft Quarto analysis](interactive/interactive-day4am.qmd){target="_blank"} | [Self assessment](final-project/final-project-self-assessment.qmd) | GitHub project management tools |
-| Afternoon | [Peer feedback and contribution](final-project/final-project-peer-review.qmd){target="_blank"} | Open working time | Peer feedback |
+| Morning | [Draft Quarto analysis](interactive/interactive-day4am.qmd){target="_blank"} | [Self assessment](final-project/final-project-self-assessment.qmd) | [GitHub project management tools](https://forms.gle/65vKKrNsMGMHPJpi6){target="_blank"} |
+| Afternoon | Open working time | [Peer feedback and contribution](final-project/final-project-peer-review.qmd){target="_blank"} | [Peer feedback](https://forms.gle/zwQnjM6M2SCkcxYb9){target="_blank"} |
 
 : {.hover .bordered}

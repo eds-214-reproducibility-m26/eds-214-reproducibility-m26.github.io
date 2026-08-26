@@ -1089,14 +1089,14 @@
     "href": "course-materials/day4.html",
     "title": "Final project self-assessment and peer feedback",
     "section": "",
-    "text": "No lectures today! All interactive sessions.\n\n\n\n Session\n Interactive session\n Interactive session\n Reflection\n\n\n\n\nMorning\nDraft Quarto analysis\nSelf assessment\nGitHub project management tools\n\n\nAfternoon\nPeer feedback and contribution\nOpen working time\nPeer feedback"
+    "text": "No lectures today! All interactive sessions.\n\n\n\n Session\n Interactive session\n Interactive session\n Reflection\n\n\n\n\nMorning\nDraft Quarto analysis\nSelf assessment\nGitHub project management tools\n\n\nAfternoon\nOpen working time\nPeer feedback and contribution\nPeer feedback"
   },
   {
     "objectID": "course-materials/day4.html#class-materials",
     "href": "course-materials/day4.html#class-materials",
     "title": "Final project self-assessment and peer feedback",
     "section": "",
-    "text": "No lectures today! All interactive sessions.\n\n\n\n Session\n Interactive session\n Interactive session\n Reflection\n\n\n\n\nMorning\nDraft Quarto analysis\nSelf assessment\nGitHub project management tools\n\n\nAfternoon\nPeer feedback and contribution\nOpen working time\nPeer feedback"
+    "text": "No lectures today! All interactive sessions.\n\n\n\n Session\n Interactive session\n Interactive session\n Reflection\n\n\n\n\nMorning\nDraft Quarto analysis\nSelf assessment\nGitHub project management tools\n\n\nAfternoon\nOpen working time\nPeer feedback and contribution\nPeer feedback"
   },
   {
     "objectID": "course-materials/final-project/final-project-peer-review.html",
@@ -1285,14 +1285,21 @@
     "href": "course-materials/interactive/interactive-day4am.html#goals",
     "title": "Draft Quarto Analysis",
     "section": "Goals",
-    "text": "Goals\nIn this session, you’re going to convert your spaghetti code into a reproducible Quarto document. Then you’ll use GitHub Pages to share your results."
+    "text": "Goals\nIn this session, you’re going to convert your spaghetti code into a reproducible Quarto document. Then you’ll use GitHub Pages to share your results.\nFor this session, the most important goals are:\n\nCreate a Quarto document in paper/\nRender the Quarto document to HTML in docs/\nEnable GitHub Pages to share your analysis online\n\nYou do not need to accomplish any of the following yet. We’ll keep working towards them this afternoon and tomorrow morning.\n\nImplement your entire analysis in Quarto\nMeet all of the final project specs"
   },
   {
     "objectID": "course-materials/interactive/interactive-day4am.html#instructions",
     "href": "course-materials/interactive/interactive-day4am.html#instructions",
     "title": "Draft Quarto Analysis",
     "section": "Instructions",
-    "text": "Instructions\n\nConvert to Quarto\nThe FlukeAndFeather Workflow Organization System™ puts the manuscript Quarto document in the paper/ folder and renders it to the docs/ folder. Why docs/? Because GitHub Pages looks for web pages in the docs/ folder. You’ll see exactly how in the next section..\nMake sure you’re on the main branch before proceeding.\n\nCreate a Quarto document in paper/ called “paper.qmd”.\nAdd markdown headers for Background, Data, Methods, and Results.\nMigrate your spaghetti code to code chunks under the appropriate headers.\nAdd markdown text as appropriate to explain your replication.\n\nDon’t render just yet. First we need to set up GitHub Pages.\n\n\nSet up GitHub Pages\n\nLet’s tell your Quarto document you want the outputs in your docs/ folder. In your paper/ folder, create a file called “_quarto.yml”1. Add the following lines:\n\nproject:\n  output-dir: ../docs\n\nRender paper.qmd. Verify it created paper.html in docs/.\nNavigate to your repo on GitHub. Go to Settings &gt; Code and automation &gt; Pages.\nChange your Branch settings to match the image below. Choose the main branch, /docs directory, and hit Save.\n\n\n\nGo back to RStudio. Commit and push your changes.\nPop back to your GitHub repo. Switch from Settings to Actions. You should see workflow run(s) deploying your Pages site, similar to the screenshot below.\n\n\n\nWhen the workflow(s) are all green, navigate your browser to [your username].github.io/[reponame]/paper.html. You should see your analysis rendered in all its glory."
+    "text": "Instructions\n\nConvert to Quarto\nThe FlukeAndFeather Workflow Organization System™ puts the manuscript Quarto document in the paper/ folder and renders it to the docs/ folder. Why docs/? Because GitHub Pages looks for web pages in the docs/ folder. You’ll see exactly how in the next section..\nMake sure you’re on the main branch before proceeding.\n\nCreate a Quarto document in paper/ called “paper.qmd”.\nAdd markdown headers for Background, Data, Methods, and Results.\nMigrate your spaghetti code to code chunks under the appropriate headers.\nAdd markdown text as appropriate to explain your replication.\n\nDon’t render just yet. First we need to set up GitHub Pages.\n\n\nSet up GitHub Pages\n\nLet’s tell your Quarto document you want the outputs in your docs/ folder. In your paper/ folder, create a file called “_quarto.yml”1. Add the following lines:\n\nproject:\n  output-dir: ../docs\n\nRender paper.qmd. Verify it created paper.html in docs/.\nNavigate to your repo on GitHub. Go to Settings &gt; Code and automation &gt; Pages.\nChange your Branch settings to match the image below. Choose the main branch, /docs directory, and hit Save.\n\n\n\nGo back to Positron. Commit and push your changes.\nNow go back to your GitHub repo. Switch from Settings to Actions. You should see workflow run(s) deploying your Pages site, similar to the screenshot below.\n\n\n\nWhen the workflow(s) are all green, navigate your browser to &lt;your username&gt;.github.io/[reponame]/paper.html. You should see your analysis rendered in all its glory."
+  },
+  {
+    "objectID": "course-materials/interactive/interactive-day4am.html#next-steps",
+    "href": "course-materials/interactive/interactive-day4am.html#next-steps",
+    "title": "Draft Quarto Analysis",
+    "section": "Next steps",
+    "text": "Next steps\nOnce you"
   },
   {
     "objectID": "course-materials/interactive/interactive-day4am.html#footnotes",

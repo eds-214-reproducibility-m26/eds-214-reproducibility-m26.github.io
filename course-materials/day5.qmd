@@ -10,7 +10,7 @@ No lectures today! All interactive sessions.
 
 | {{< session >}} | {{< interactive >}} | {{< interactive >}} | {{< reflection >}} |
 |------------------|------------------|------------------|------------------|
-| Morning | Meet your next instructor | [Final project submission](final-project/final-project-submission.qmd) | Course goals (revisited) |
-| Afternoon | Instructor feedback | Open working time | Course evaluation |
+| Morning | Meet your next instructor | [Final project submission](final-project/final-project-submission.qmd) | [Course goals (revisited)](https://forms.gle/H4A2WDkXCBKtXX3U9){target="_blank"} |
+| Afternoon | Instructor feedback | Open working time | [Course evaluation](https://forms.gle/dcTTooY8expr5vbr8){target="_blank"} |
 
 : {.hover .bordered}
