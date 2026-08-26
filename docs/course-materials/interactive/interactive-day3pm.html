@@ -243,7 +243,7 @@ div.csl-indent {
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#instructions" id="toc-instructions" class="nav-link" data-scroll-target="#instructions">Instructions</a>
   <ul class="collapse">
-  <li><a href="#identify-and-describe-the-task" id="toc-identify-and-describe-the-task" class="nav-link" data-scroll-target="#identify-and-describe-the-task">Identify and describe the task</a></li>
+  <li><a href="#identify-the-code-for-the-task" id="toc-identify-the-code-for-the-task" class="nav-link" data-scroll-target="#identify-the-code-for-the-task">Identify the code for the task</a></li>
   <li><a href="#write-your-function" id="toc-write-your-function" class="nav-link" data-scroll-target="#write-your-function">Write your function</a></li>
   <li><a href="#refactor-your-spaghetti" id="toc-refactor-your-spaghetti" class="nav-link" data-scroll-target="#refactor-your-spaghetti">Refactor your spaghetti</a></li>
   <li><a href="#commit-your-changes-and-create-a-pull-request" id="toc-commit-your-changes-and-create-a-pull-request" class="nav-link" data-scroll-target="#commit-your-changes-and-create-a-pull-request">Commit your changes and create a pull request</a></li>
@@ -278,57 +278,71 @@ div.csl-indent {
 </section>
 <section id="goals" class="level2">
 <h2 class="anchored" data-anchor-id="goals">Goals</h2>
-<p>In this session, you’re going to pick a task in your spaghetti code and refactor it into a function. As you do so, you’ll learn how to apply two GitHub project management tools we covered in lecture: Issues and Pull Requests.</p>
+<p>In this session, you’re going to take the <strong>moving average task</strong> in your spaghetti code and <strong>refactor it into a function</strong>. As you do so, you’ll learn how to apply two GitHub project management tools we covered in lecture: Issues and Pull Requests.</p>
 </section>
 <section id="instructions" class="level2">
 <h2 class="anchored" data-anchor-id="instructions">Instructions</h2>
-<section id="identify-and-describe-the-task" class="level3">
-<h3 class="anchored" data-anchor-id="identify-and-describe-the-task">Identify and describe the task</h3>
-<p>It’s probably hard to pick out a task directly from spaghetti code. That’s why it’s called spaghetti! It’s probably easier to refer to your flowchart. Pick a task in your workflow and answer the following questions. Picking the right scope for a task is subjective, and you may need to revise your answers a couple times to find the right level of complexity to refactor.</p>
-<p><strong>Q1:</strong> What is the task? Plain language, 2-4 sentences.</p>
-<p><strong>Q2:</strong> What are the task’s <em>inputs</em>? What data and parameters do you need to know to do the task?</p>
-<p><strong>Q3:</strong> What is the task’s <em>output</em>? Be specific! If it’s a vector, what type (e.g., character or numeric) is it and how long is it? If it’s a data frame, what are the column names and what are their types? Are there constraints on what the output can be (e.g., sorted, range limits, etc)?</p>
-<p><strong>Q4:</strong> Which lines of code in your spaghetti currently perform the task?</p>
-<p>Answer these questions in a GitHub Issue in your repo (<a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue">instructions here</a>). For <strong>Q4</strong>, you should directly <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet?apiVersion=2022-11-28">link to the code snippet</a>.</p>
-</section>
-<section id="write-your-function" class="level3">
-<h3 class="anchored" data-anchor-id="write-your-function">Write your function</h3>
-<p>In the FlukeAndFeather Workflow Organization System™️, functions go in scripts in the R/ directory. This is a common convention for organizing R projects.</p>
-<p><strong>Before proceeding, create a branch and switch to it.</strong></p>
-<p>Create a script in the R/ directory. Give it a name that describes your task.</p>
-<p>Write a function to perform your task. Your answers from the previous section should guide you!</p>
-<ul>
-<li><p>Your answer to <strong>Q1</strong> should help you pick the function’s name.</p></li>
-<li><p>Your answer to <strong>Q2</strong> defines the function’s parameters.</p></li>
-<li><p>Your answer to <strong>Q3</strong> defines the function’s return value.</p></li>
-<li><p>Your answer to <strong>Q4</strong> is the starting point for the function body.</p></li>
-</ul>
-<p>Here’s a simple function to refresh your memory for R function syntax.</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>add_nums <span class="ot">&lt;-</span> <span class="cf">function</span>(num1, num2) {</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  result <span class="ot">&lt;-</span> num1 <span class="sc">+</span> num2</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">return</span>(result)</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="callout callout-style-default callout-tip callout-titled">
+<section id="identify-the-code-for-the-task" class="level3">
+<h3 class="anchored" data-anchor-id="identify-the-code-for-the-task">Identify the code for the task</h3>
+<p>Find the code in your spaghetti script where you process the stream chemistry data with the moving average. <em>Make a note of the line numbers</em>.</p>
+<p>Open a GitHub Issue in your repo (<a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue">instructions here</a>). Make the title “Refactor moving average code”. <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet?apiVersion=2022-11-28">Link to the lines of code</a> in your spaghetti script in the <strong>body</strong> of the Issue. Tag your instructors (@FlukeAndFeather and @avidalmeza) in the body of the Issue.</p>
+<div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Tip
+Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Steps “Identify and describe the task” and “Write your function” probably will require some iteration. As you start writing your function, you may find it makes sense to redefine your task, add or remove a parameter, or reformat the output. That’s all part of the process!</p>
+<p>Tag your instructors in the <strong>body</strong> of the Issue, <em>not</em> the title.</p>
 </div>
 </div>
+</section>
+<section id="write-your-function" class="level3">
+<h3 class="anchored" data-anchor-id="write-your-function">Write your function</h3>
+<p>Function definitions go in scripts in the R/ directory. This is a common convention for organizing R projects.</p>
+<p><strong>Before proceeding, create a branch and switch to it.</strong></p>
+<p>Create a script in the R/ directory. Call it <strong>moving-average.R</strong>. Below, I’ve given you the outline of the function for the moving average. Fill it in to complete the function.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># The input to this function should be a data frame containing stream chemistry data</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>moving_average <span class="ot">&lt;-</span> <span class="cf">function</span>(____) {</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Initialize a tibble to contain the results</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  result <span class="ot">&lt;-</span> <span class="fu">tibble</span>(</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">window_start =</span> <span class="fu">seq</span>(____, ____, <span class="at">by =</span> _____),</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">k_mgl =</span> <span class="cn">NA</span>,</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">mg_mgl =</span> <span class="cn">NA</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Fill in the rest of the ions</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Fill in the iterator and sequence</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (___ <span class="cf">in</span> ___) {</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create variables for the start and end of the current window</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    w1 <span class="ot">&lt;-</span> ___</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>    w2 <span class="ot">&lt;-</span> ___</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create a logical vector, called "in_window", that says which samples are inside the window</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Hint: you'll compare sample dates to the start and end of the window</span></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    in_window <span class="ot">&lt;-</span> ___</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Use indexing to pull out the ion concentrations that fall inside the window</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    k_window <span class="ot">&lt;-</span> ___<span class="sc">$</span>___[___]</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="co"># The line above gets potassium in the window. Get the rest of the ions too</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Calculate the mean of each ion concentration and fill in the result</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    result<span class="sc">$</span>k_mgl[___] <span class="ot">&lt;-</span> <span class="fu">mean</span>(___)</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Return the result</span></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
 <section id="refactor-your-spaghetti" class="level3">
 <h3 class="anchored" data-anchor-id="refactor-your-spaghetti">Refactor your spaghetti</h3>
 <p>You’ve defined your function, now it’s time to use it.</p>
 <ol type="1">
 <li>At the beginning of your analysis script (the spaghetti), use the <code>source()</code> function to load your function. If your function is in <code>foo.R</code>, you’d write <code>source("R/foo.R")</code>.</li>
-<li>Replace the code you identified in <strong>Q4</strong> with a call to your function.</li>
-<li>Run your analysis script and verify the results remain the same. This will probably require some debugging!</li>
+<li>Replace the code you identified in your Issue with a call to the function.</li>
+<li>Run your analysis script and verify the results. This will probably require some debugging!</li>
 </ol>
 </section>
 <section id="commit-your-changes-and-create-a-pull-request" class="level3">

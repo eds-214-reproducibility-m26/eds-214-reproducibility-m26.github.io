@@ -22,62 +22,68 @@ One good way to refactor your code is to write a function to perform a task. Wri
 
 ## Goals
 
-In this session, you're going to pick a task in your spaghetti code and refactor it into a function. As you do so, you'll learn how to apply two GitHub project management tools we covered in lecture: Issues and Pull Requests.
+In this session, you're going to take the **moving average task** in your spaghetti code and **refactor it into a function**. As you do so, you'll learn how to apply two GitHub project management tools we covered in lecture: Issues and Pull Requests.
 
 ## Instructions
 
-### Identify and describe the task
+### Identify the code for the task
 
-It's probably hard to pick out a task directly from spaghetti code. That's why it's called spaghetti! It's probably easier to refer to your flowchart. Pick a task in your workflow and answer the following questions. Picking the right scope for a task is subjective, and you may need to revise your answers a couple times to find the right level of complexity to refactor.
+Find the code in your spaghetti script where you process the stream chemistry data with the moving average. *Make a note of the line numbers*.
 
-**Q1:** What is the task? Plain language, 2-4 sentences.
+Open a GitHub Issue in your repo ([instructions here](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)). Make the title "Refactor moving average code". [Link to the lines of code](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet?apiVersion=2022-11-28) in your spaghetti script in the **body** of the Issue. Tag your instructors (\@FlukeAndFeather and \@avidalmeza) in the body of the Issue.
 
-**Q2:** What are the task's *inputs*? What data and parameters do you need to know to do the task?
-
-**Q3:** What is the task's *output*? Be specific! If it's a vector, what type (e.g., character or numeric) is it and how long is it? If it's a data frame, what are the column names and what are their types? Are there constraints on what the output can be (e.g., sorted, range limits, etc)?
-
-**Q4:** Which lines of code in your spaghetti currently perform the task?
-
-Answer these questions in a GitHub Issue in your repo ([instructions here](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)). For **Q4**, you should directly [link to the code snippet](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-a-permanent-link-to-a-code-snippet?apiVersion=2022-11-28).
+::: callout-important
+Tag your instructors in the **body** of the Issue, *not* the title.
+:::
 
 ### Write your function
 
-In the FlukeAndFeather Workflow Organization System™️, functions go in scripts in the R/ directory. This is a common convention for organizing R projects.
+Function definitions go in scripts in the R/ directory. This is a common convention for organizing R projects.
 
 **Before proceeding, create a branch and switch to it.**
 
-Create a script in the R/ directory. Give it a name that describes your task.
-
-Write a function to perform your task. Your answers from the previous section should guide you!
-
--   Your answer to **Q1** should help you pick the function's name.
-
--   Your answer to **Q2** defines the function's parameters.
-
--   Your answer to **Q3** defines the function's return value.
-
--   Your answer to **Q4** is the starting point for the function body.
-
-Here's a simple function to refresh your memory for R function syntax.
+Create a script in the R/ directory. Call it **moving-average.R**. Below, I've given you the outline of the function for the moving average. Fill it in to complete the function.
 
 ``` r
-add_nums <- function(num1, num2) {
-  result <- num1 + num2
-  return(result)
+# The input to this function should be a data frame containing stream chemistry data
+moving_average <- function(____) {
+  # Initialize a tibble to contain the results
+  result <- tibble(
+    window_start = seq(____, ____, by = _____),
+    k_mgl = NA,
+    mg_mgl = NA,
+    # Fill in the rest of the ions
+  )
+
+  # Fill in the iterator and sequence
+  for (___ in ___) {
+    # Create variables for the start and end of the current window
+    w1 <- ___
+    w2 <- ___
+
+    # Create a logical vector, called "in_window", that says which samples are inside the window
+    # Hint: you'll compare sample dates to the start and end of the window
+    in_window <- ___
+
+    # Use indexing to pull out the ion concentrations that fall inside the window
+    k_window <- ___$___[___]
+    # The line above gets potassium in the window. Get the rest of the ions too
+
+    # Calculate the mean of each ion concentration and fill in the result
+    result$k_mgl[___] <- mean(___)
+  }
+  
+  # Return the result
 }
 ```
-
-::: callout-tip
-Steps "Identify and describe the task" and "Write your function" probably will require some iteration. As you start writing your function, you may find it makes sense to redefine your task, add or remove a parameter, or reformat the output. That's all part of the process!
-:::
 
 ### Refactor your spaghetti
 
 You've defined your function, now it's time to use it.
 
 1.  At the beginning of your analysis script (the spaghetti), use the `source()` function to load your function. If your function is in `foo.R`, you'd write `source("R/foo.R")`.
-2.  Replace the code you identified in **Q4** with a call to your function.
-3.  Run your analysis script and verify the results remain the same. This will probably require some debugging!
+2.  Replace the code you identified in your Issue with a call to the function.
+3.  Run your analysis script and verify the results. This will probably require some debugging!
 
 ### Commit your changes and create a pull request
 

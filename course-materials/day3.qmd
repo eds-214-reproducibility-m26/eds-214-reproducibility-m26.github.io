@@ -9,8 +9,8 @@ bibliography: references.bib
 
 | {{< session >}} | {{< lecture >}} | {{< interactive >}} | {{< reflection >}} |
 |---------------|------------------------|----------------|----------------|
-| Morning | [Version control with git](lecture-slides/lecture-day3am-slides.qmd){target="_blank"} | [Git branching](interactive/interactive-day3am.qmd) | Problem solving |
-| Afternoon | [Collaboration with GitHub](lecture-slides/lecture-day3pm-slides.qmd){target="_blank"} | [Refactor a function](interactive/interactive-day3pm.qmd) | Final project specs |
+| Morning | [Version control with git](lecture-slides/lecture-day3am-slides.qmd){target="_blank"} | [Git branching](interactive/interactive-day3am.qmd) | [Problem solving](https://forms.gle/Qqu7uHCzMUDM7HWx7){target="_blank"} |
+| Afternoon | [Collaboration with GitHub](lecture-slides/lecture-day3pm-slides.qmd){target="_blank"} | [Refactor a function](interactive/interactive-day3pm.qmd) | [Final project specs](https://forms.gle/k6EYVK6cMxQdXRrx9){target="_blank"} |
 
 : {.hover .bordered}
 

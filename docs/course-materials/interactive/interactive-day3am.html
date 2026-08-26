@@ -241,9 +241,9 @@ Note
 <p><code>git init [repo name]</code> Create a repository</p>
 <p><code>git add [file]</code> Stage a file for commit</p>
 <p><code>git commit -m "[message]"</code> Commit changes with a message</p>
-<p><code>git branch [branch name]</code> Create a new branch from the current commit</p>
-<p><code>git switch [branch name]</code> Switch to another branch</p>
+<p><code>git switch [-c] [branch name]</code> Create a new branch (with <code>-c</code>) or switch to an existing branch</p>
 <p><code>git status</code> Summarize status of repo, including uncommitted changes and the current branch</p>
+<p><code>git log</code> See commit history of current branch</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -265,7 +265,7 @@ Note
 </div>
 </div>
 <p><strong>1) Create a new local git repository</strong></p>
-<p>Open a terminal. Navigate to a folder you can put your repo in. Create a new repository called foo. Create README.md, leave it empty. Commit your changes.</p>
+<p>Open a terminal. Navigate to your eds214 folder. Create a new repository called `mergeconflict2`. Create README.md, leave it empty. Commit your changes.</p>
 <p><strong>2) Create a branch</strong></p>
 <p>Create a new branch called <code>bugFix</code>. Switch to that branch. Check that you’re on the right branch.</p>
 <p><strong>3) Make some changes in one branch</strong></p>
@@ -307,7 +307,7 @@ You have unmerged paths.
 Unmerged paths:
   (use "git add &lt;file&gt;..." to mark resolution)
     both modified:   README.md</code></pre>
-<p>Open README.md in a text editor. Resolve the merge conflict by choosing the changes from either <code>main</code> or <code>bugFix</code>. Close the text editor, then commit your changes. Verify the merge is complete by checking the status of your repo.</p>
+<p>Open README.md in a Positron. Resolve the merge conflict by choosing the changes from either <code>main</code> or <code>bugFix</code>. Save the file, then stage and commit your changes. Verify the merge is complete by checking the status of your repo.</p>
 <p><strong>7) Draw!</strong></p>
 <p>Draw the commit history of your repo. Find a partner and compare your drawings. Make edits as necessary. Confirm your drawing’s accuracy with an instructor.</p>
 </section>
@@ -330,7 +330,7 @@ Note
 </div>
 </div>
 <p>In order to resolve the conflict, you first have to pull the remote version (which should have the changes you made on Workbench) down to your laptop.</p>
-<p>Open your EDS 214 project in RStudio locally (<em>not</em> on Workbench). At the Terminal, run <code>git pull</code>. You should get the following error message.</p>
+<p>Open your EDS 214 final project in Positron locally (<em>not</em> on Workbench). At the Terminal, run <code>git pull</code>. You should get the following error message.</p>
 <pre><code>hint: You have divergent branches and need to specify how to reconcile them.
 hint: You can do so by running one of the following commands sometime before
 hint: your next pull:

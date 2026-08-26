@@ -242,7 +242,7 @@ After choosing which code to keep, you have to let git know you're done.
 
 `git commit -m "Resolved merge conflict"`
 
-**In RStudio, would you run this command at the Console or the Terminal? How do you know?**
+**In Positron, would you run this command at the Console or the Terminal? How do you know?**
 
 ---
 
@@ -296,7 +296,7 @@ Which commit history below could yield a merge conflict? Why?
 
 <hr>
 
-Let's switch over to RStudio and do a live demo with 
+Let's switch over to Positron and do a live demo with 
 
 * Branching 
 * Merging

@@ -40,11 +40,11 @@ We're going to do this almost entirely at the command line, to give you more pra
 
 `git commit -m "[message]"` Commit changes with a message
 
-`git branch [branch name]` Create a new branch from the current commit
-
-`git switch [branch name]` Switch to another branch
+`git switch [-c] [branch name]` Create a new branch (with `-c`) or switch to an existing branch
 
 `git status` Summarize status of repo, including uncommitted changes and the current branch
+
+`git log` See commit history of current branch
 :::
 
 ::: callout-note
@@ -63,7 +63,7 @@ We're going to do this almost entirely at the command line, to give you more pra
 
 **1) Create a new local git repository**
 
-Open a terminal. Navigate to a folder you can put your repo in. Create a new repository called foo. Create README.md, leave it empty. Commit your changes.
+Open a terminal. Navigate to your eds214 folder. Create a new repository called \`mergeconflict2\`. Create README.md, leave it empty. Commit your changes.
 
 **2) Create a branch**
 
@@ -118,7 +118,7 @@ Unmerged paths:
     both modified:   README.md
 ```
 
-Open README.md in a text editor. Resolve the merge conflict by choosing the changes from either `main` or `bugFix`. Close the text editor, then commit your changes. Verify the merge is complete by checking the status of your repo.
+Open README.md in a Positron. Resolve the merge conflict by choosing the changes from either `main` or `bugFix`. Save the file, then stage and commit your changes. Verify the merge is complete by checking the status of your repo.
 
 **7) Draw!**
 
@@ -138,7 +138,7 @@ Yesterday, your conflicting changes were *both* in the `main` branch, because yo
 
 In order to resolve the conflict, you first have to pull the remote version (which should have the changes you made on Workbench) down to your laptop.
 
-Open your EDS 214 project in RStudio locally (*not* on Workbench). At the Terminal, run `git pull`. You should get the following error message.
+Open your EDS 214 final project in Positron locally (*not* on Workbench). At the Terminal, run `git pull`. You should get the following error message.
 
 ```         
 hint: You have divergent branches and need to specify how to reconcile them.
