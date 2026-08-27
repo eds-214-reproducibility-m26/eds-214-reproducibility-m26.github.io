@@ -43,16 +43,25 @@ The FlukeAndFeather Workflow Organization System™ puts the manuscript Quarto d
 
 **Make sure you're on the `main` branch before proceeding.**
 
-1.  Create a Quarto document in `paper/` called "paper.qmd".
+1.  Create a Quarto document in `paper/` called `paper.qmd`.
 2.  Add markdown headers for **Background**, **Data**, **Methods**, and **Results**.
 3.  Migrate your spaghetti code to code chunks under the appropriate headers.
+
+::: callout-tip
+In Quarto documents, all text is interpreted as markdown unless it's inside a code chunk. Code chunks look like this:
+
+```{{r}}
+your_code <- goes(here)
+``` 
+:::
+
 4.  Add markdown text as appropriate to explain your replication.
 
 Don't render just yet. First we need to set up GitHub Pages.
 
 ### Set up GitHub Pages
 
-1.  Let's tell your Quarto document you want the outputs in your `docs/` folder. In your `paper/` folder, create a file called "\_quarto.yml"[^1]. Add the following lines:
+1.  Let's tell your Quarto document you want the outputs in your `docs/` folder. In your `paper/` folder, create a file called `_quarto.yml`[^1]. Add the following lines:
 
 [^1]: Try doing it at the command line!
 
@@ -61,9 +70,9 @@ project:
   output-dir: ../docs
 ```
 
-2.  Render paper.qmd. Verify it created paper.html in `docs/`.
+2.  Render `paper.qmd`. Verify it created `paper.html` in `docs/`.
 3.  Navigate to your repo on GitHub. Go to **Settings \> Code and automation \> Pages**.
-4.  Change your **Branch** settings to match the image below. Choose the main branch, /docs directory, and hit **Save**.
+4.  Change your **Branch** settings to match the image below. Choose the `main` branch, `/docs` directory, and hit **Save**.
 
 ![](images/day4/ghpages.png){width="500"}
 
@@ -72,8 +81,4 @@ project:
 
 ![](images/day4/ghactions.png){width="500"}
 
-7.  When the workflow(s) are all green, navigate your browser to \<your username\>.github.io/\[reponame\]/paper.html. You should see your analysis rendered in all its glory.
-
-## Next steps
-
-Once you
+7.  When the workflow(s) are all green, navigate your browser to **\<your username\>.github.io/\<reponame\>/paper.html**. You should see your analysis rendered in all its glory.
